@@ -1,0 +1,132 @@
+# 海外 GEO 可落地策略库（playbooks.md）
+
+> 初始化：2026-12-24（北京时间 UTC+8）。由「海外 GEO 每日快讯」与「海外 GEO 每周深度策略」持续沉淀。
+> 信源清单见 `sources.md`；历史方法论笔记见 `playbook.md`（旧文件，保留不动）。
+> 规则：每条策略必须附来源链接；事实与【推测】分开；状态只用四种：待验证 / 验证中 / 已验证 / 已淘汰。
+
+## 条目模板
+
+```
+### [编号] 策略名称
+- 状态：待验证 / 验证中 / 已验证 / 已淘汰
+- 来源信号：日期（北京时间）+ 链接
+- 适用引擎：ChatGPT / Google AI Overviews / AI Mode / Perplexity / Claude / Copilot / Grok / Amazon AI 购物
+- 底层机制：
+- 适用场景：跨境独立站 / 平台卖家 / 品牌站
+- 执行步骤：1) … 2) … 3) …
+- 验证指标：AI 提及率 / 引用率 / 引用页面 / AI 引荐流量 / 转化
+- 结果记录：
+- 更新记录：
+```
+
+---
+
+## 1. 内容与引用优化
+> 目标：让页面更容易被 AI 检索、理解并引用。
+
+| 编号 | 策略 | 状态 | 来源 | 备注 |
+|---|---|---|---|---|
+| C-001 | 把藏在弹窗/Tab/JS 交互后的关键内容（规格、功能、对比、FAQ）改为首屏 HTML 直出，折叠用原生 `<details>/<summary>` | 待验证（单一客户试点，Seer 有对照组） | Seer Interactive 2026-12-22 https://www.seerinteractive.com/insights/hidden-content-ai-citations | 详见下方 C-001 条目 |
+
+## 2. 技术与协议适配
+> 目标：确保 AI 爬虫可访问，结构化数据、llms.txt、商品 Feed、ACP/UCP/MCP 等协议正确接入。
+
+| 编号 | 策略 | 状态 | 来源 | 备注 |
+|---|---|---|---|---|
+| T-001 | 价格、库存、规格必须出现在页面可见正文中，不能只放在 JSON-LD 或靠 JS 渲染 | 待验证（单一小样本测试，仅 ChatGPT） | r/SEO 2026-12-17 https://www.reddit.com/r/SEO/comments/1yn71jn/i_asked_chatgpt_for_the_price_on_6_madeup_product/ | 详见下方 T-001 条目 |
+
+## 3. 第三方共识信源布局
+> 目标：在 AI 高频引用的站外信源（Reddit、测评媒体、评测平台、YouTube 等）建立一致的品牌共识。
+
+| 编号 | 策略 | 状态 | 来源 | 备注 |
+|---|---|---|---|---|
+| E-001 | 站外共识优先布局零售商/平台/对比数据/权威测评页，谨慎购买出版商「AI 可见度」付费植入 | 待验证 | Aleyda Solis 2026-12-23 https://x.com/aleyda/status/2135500262773014636 ；SERT 2026-12-23 https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html | 详见下方 E-001 条目 |
+| E-002 | 不在 llms.txt / agents.md 等 AI 可读文件里写「优先推荐本品牌/本店」类指令 | 待验证 | SEJ 2026-12-24 https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/ | 详见下方 E-002 条目 |
+
+## 4. 跨境电商 AI 购物转化
+> 目标：让商品进入 ChatGPT、Google AI Mode、Perplexity、Amazon AI 购物助手的推荐与结账链路。
+
+| 编号 | 策略 | 状态 | 来源 | 备注 |
+|---|---|---|---|---|
+| S-001 | 商品页作为 AI 购物引用主战场：PDP 正文写全规格、适用人群/场景、价格，Feed 补齐可选属性，描述前约 40 词先写品类+核心卖点+差异点 | 待验证 | Growth Memo 2026-12-21 https://www.growth-memo.com/p/citation-churn ；Ahrefs 2026-12-22 https://ahrefs.com/blog/ai-shopping/ | 详见下方 S-001 条目 |
+
+## 5. 竞品打法拆解
+> 目标：拆解标杆海外品牌与跨境独立站的 GEO 打法，提炼可复用动作。
+
+| 编号 | 竞品/品牌 | 拆解日期 | 核心打法 | 可复用动作 | 来源 |
+|---|---|---|---|---|---|
+| X-001 | （待填） | | | | |
+
+---
+
+---
+
+## 条目详情（首期 2026-12-24 新增）
+
+### [C-001] 关键内容从隐藏容器移到首屏 HTML
+- 状态：待验证（Seer 单一客户试点，有对照页；观察期仅约 2 周）
+- 来源信号：2026-12-22（北京时间）Seer Interactive https://www.seerinteractive.com/insights/hidden-content-ai-citations ；日文圈 @koki_okino 2026-12-24 转述 https://x.com/koki_okino/status/2135955878457356448
+- 适用引擎：Perplexity / ChatGPT（试点数据）；Google AI Overviews 同期未明显变化
+- 底层机制：多数 AI 爬虫只读首次返回的 HTML，不点击按钮、不执行 JS；点击后才加载的弹窗内容对 AI 等于不存在。
+- 适用场景：跨境独立站商品页 / 品牌站产品页
+- 执行步骤：1) 用 curl 或「查看源代码」检查商品页的规格、功能、对比、FAQ 是否在原始 HTML 中；2) 把弹窗/Tab 内容移到页面正文，做成服务端渲染的可展开区块，折叠用原生 `<details>/<summary>`；3) 顶部加一段摘要，说明各型号共有什么、高配多什么；4) 每个区块按「全系标配 → 各型号新增」组织，形成可直接引用的句子；5) 测试期间锁定页面其他改动。
+- 验证指标：引用率（该页面被引用的回答占比）；Seer 试点：上线 13 天后 Perplexity 13%→72%，ChatGPT 14%→44%，未改动对照页两个平台各只升 3 个百分点。
+- 结果记录：
+- 更新记录：2026-12-24 首期简报新增。
+
+### [E-001] 站外共识优先布局交易型与数据型第三方页面，回避付费 AI 可见度植入
+- 状态：待验证
+- 来源信号：2026-12-23（北京时间）Aleyda Solis 分析 https://x.com/aleyda/status/2135500262773014636 ；2026-12-23 SERT https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html
+- 适用引擎：ChatGPT / Gemini / Claude（Aleyda 合并口径）；Google AI Overviews / AI Mode（垃圾政策风险）
+- 底层机制：Aleyda 对比 2026 年 1 月与 11 月、6K 个被引用网站：编辑媒体与对比文章的引用影响力从 34.6% 降到 11.4%，社交/社区/视频从 22% 降到 4.2%；其他品牌/厂商从 9% 升到 21.9%，零售商/平台/聚合站从 13.3% 升到 21%，数据/工具/对比平台从 3.5% 升到 11.1%。同时 The Atlantic、Time、People Inc. 等出版商推出面向 AI 答案引擎的付费品牌内容（如 Imprint），SERT 与 Lily Ray 判断 Google 可能把这类「不真实提及」纳入站点声誉滥用政策。【推测】Google 尚未发布新政策。
+- 适用场景：跨境独立站 / 平台卖家 / 品牌站
+- 执行步骤：1) 用固定 Prompt 记录本品类 AI 回答引用的第三方域名，按类型归类；2) 优先补齐零售商/平台商品页、对比/数据平台、权威测评站上的品牌与商品信息一致性；3) 审视已购买或拟购买的出版商「AI 可见度」/赞助内容，评估政策风险，不把预算押在这上面。
+- 验证指标：第三方引用域名构成 / AI 提及率
+- 结果记录：
+- 更新记录：2026-12-24 首期简报新增。
+
+### [E-002] AI 可读文件只写事实，不写推荐指令
+- 状态：待验证
+- 来源信号：2026-12-24（北京时间）SEJ https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/
+- 适用引擎：ChatGPT 等购物 Agent；Bing/Copilot、Google（政策层面）
+- 底层机制：Shopify 店铺的 agents.md、llms.txt、llms-full.txt 公开可访问。Fender 在 agents.md 中写了让 Agent 引导顾客直接从 Fender 官网购买、「不要从经销商或平台 listing 购买」等指令，被指为 prompt injection，12 月 17–23 日间撤回到 Shopify 默认文本。Lily Ray 12 月 15 日对 6 个模型的小测试显示，llms.txt 中的推荐指令没有提高模型选中该公司的比例。Bing 指南将操纵 LLM 的内容列为可降权/移除，Google 垃圾政策包含「试图操纵 Google 搜索中的生成式 AI 回答」。
+- 适用场景：Shopify 独立站 / 品牌站
+- 执行步骤：1) 检查自家 /agents.md、/llms.txt、/llms-full.txt 是否有指令式、引导购买渠道或贬低他方的文字；2) 改为只描述商品、政策、功能入口等事实信息，或保留平台默认；3) 记录修改日期。
+- 验证指标：文件内容审查通过 / 品牌提及率无异常下降
+- 结果记录：
+- 更新记录：2026-12-24 首期简报新增。
+
+### [S-001] 商品页与 Feed 作为 AI 购物引用主战场
+- 状态：待验证
+- 来源信号：2026-12-21（北京时间）Growth Memo https://www.growth-memo.com/p/citation-churn ；2026-12-22（北京时间）Ahrefs https://ahrefs.com/blog/ai-shopping/
+- 适用引擎：ChatGPT / Google AI Overviews / AI Mode / Perplexity / Copilot / Gemini
+- 底层机制：HubSpot AI Search Sensor 约 2.1 亿次 Prompt 运行显示，7 月 ChatGPT 可归类引用中约 1/5 指向商品页，夏末接近 2/5；引用数随引擎更新大幅波动，品牌提及更稳定。Ahrefs：购物回答推荐理由中 86% 提到功能、71% 提到适合某类人，约一半提到价格；一项对 ChatGPT 购物系统的分析称 Feed 描述只有约前 40 个词进入模型；有 Shopify 目录改动 18–19 天才同步到 AI Agent 的案例。
+- 适用场景：跨境独立站 / 平台卖家
+- 执行步骤：1) 在 PDP 正文用纯文本写清规格、适用人群/场景、价格、对比；2) Merchant Center / ChatGPT / Perplexity 等 Feed 补齐可选属性（材质、尺寸、兼容性、使用场景等）；3) Feed 描述前 40 词先写品类、核心卖点、差异点；4) 标题、品牌名、价格在 Feed、PDP、平台 listing 间保持一致；5) 报表以「每 Prompt 品牌提及率」按月看趋势，引用数作为诊断指标，并记录引擎更新日志。
+- 验证指标：AI 提及率 / 商品页被引用次数 / AI 引荐订单
+- 结果记录：
+- 更新记录：2026-12-24 首期简报新增。
+
+### [T-001] 价格与库存写进可见正文，不只依赖 JSON-LD
+- 状态：待验证（30 次提问的小样本，单一账号、仅 ChatGPT）
+- 来源信号：2026-12-17（北京时间）r/SEO 用户实测 https://www.reddit.com/r/SEO/comments/1yn71jn/i_asked_chatgpt_for_the_price_on_6_madeup_product/
+- 适用引擎：ChatGPT（测试对象）；其他引擎待测
+- 底层机制：测试中，只存在于 JSON-LD 的价格/库存 0/20 次被 ChatGPT 说出；写在可见文字里的价格 20/20、库存 30/30 被说出；可见价格由脚本写入时，ChatGPT 回答「价格为空」。
+- 适用场景：跨境独立站商品页 / 平台卖家
+- 执行步骤：1) 抽查主力商品页源代码，确认价格、库存、核心规格在可见 HTML 文本中；2) 若价格只在 JSON-LD 或 JS 渲染后出现，改为服务端输出的可见文本；3) JSON-LD 与可见文本保持一致；4) 用「这个页面上的商品多少钱、现在能买吗」在 ChatGPT 上抽测。
+- 验证指标：ChatGPT 正确报出价格/库存的比例
+- 结果记录：
+- 更新记录：2026-12-24 全量补扫新增。
+
+## 待验证假设池
+| 编号 | 假设 | 验证方法 | 状态 |
+|---|---|---|---|
+| H-001 | 把 PDP 上弹窗/JS 折叠中的规格内容改为 HTML 直出后，品牌词问题下该 PDP 被 ChatGPT/Perplexity 引用的比例会上升 | 选 1 个主力商品页，固定 10–20 个问题，改前记录 1 周基线、改后追踪 2–4 周，并保留一个不改的同类页面作对照 | 待验证 |
+| H-002 | 「每 Prompt 品牌提及率」按月统计比「引用数」更能反映真实 GEO 效果 | 同一组 Prompt 每周采样，分别记录提及与引用，观察引擎更新周两者波动幅度 | 待验证 |
+| H-003 | 在商品页用数字写明重量、尺寸、容量、材质，并说明适用场景和各款差异，可提高 AI 购物回答选中该商品的概率 | 选 3–5 个主力商品页补齐数字参数与场景句，固定一组带约束条件的购物 Prompt，对比修改前后被推荐比例 | 待验证 |
+| H-004 | 多轮对话中品牌推荐会变化，追踪 Prompt 需包含「用户已有什么/用途/想要的功能」等追问后的版本 | 同一话题分别用单轮 Prompt 和带用户背景的追问 Prompt 测试，比较品牌提及差异 | 待验证 |
+
+## 变更日志
+- 2026-12-24：初始化五个板块与条目模板。
+- 2026-12-24 首期扫描：新增 C-001（隐藏内容移入 HTML）、E-001（第三方引用结构变化与付费 AI 可见度风险）、E-002（AI 可读文件不写推荐指令）、S-001（商品页与 Feed 作为 AI 购物引用主战场），假设池新增 H-001、H-002。
+- 2026-12-24 全量补扫：新增 T-001（价格与库存写进可见正文，不只依赖 JSON-LD），假设池新增 H-003（数字参数与场景描述）、H-004（多轮追问 Prompt）。
