@@ -27,6 +27,7 @@
 | 编号 | 策略 | 状态 | 来源 | 备注 |
 |---|---|---|---|---|
 | C-001 | 把藏在弹窗/Tab/JS 交互后的关键内容（规格、功能、对比、FAQ）改为首屏 HTML 直出，折叠用原生 `<details>/<summary>` | 待验证（单一客户试点，Seer 有对照组） | Seer Interactive 2026-12-22 https://www.seerinteractive.com/insights/hidden-content-ai-citations | 详见下方 C-001 条目 |
+| C-002 | 按单一明确意图拆分核心商品页、对比页（X vs Y）与售后页，并在正文显性标明更新日期与结构化参数 | 待验证 | OpenAI 2026-12-24 https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization ；Ross Hudgens 2026-12-18 https://x.com/RossHudgens/status/2133945343066997075 | 详见下方 C-002 条目 |
 
 ## 2. 技术与协议适配
 > 目标：确保 AI 爬虫可访问，结构化数据、llms.txt、商品 Feed、ACP/UCP/MCP 等协议正确接入。
@@ -51,13 +52,15 @@
 |---|---|---|---|---|
 | S-001 | 商品页作为 AI 购物引用主战场：PDP 正文写全规格、适用人群/场景、价格，Feed 补齐可选属性，描述前约 40 词先写品类+核心卖点+差异点 | 待验证 | Growth Memo 2026-12-21 https://www.growth-memo.com/p/citation-churn ；Ahrefs 2026-12-22 https://ahrefs.com/blog/ai-shopping/ | 详见下方 S-001 条目 |
 | S-002 | AI 可见度监控必须同步追踪情感倾向与风险提示率（Caveat Exposure），按引擎分维度排查差评与前提条件槽点 | 待验证（46,621 条英国电商实证样本） | SEJ / Citations.io 2026-12-24 https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/ | 详见下方 S-002 条目 |
+| S-003 | GMC 全类目商品图升级至 ≥1500×1500（规避 2027-01-31 500×500 强制拒登线），WooCommerce/Shopify 独立站通过官方 UCP / Agentic Storefronts 通道接入并跑通健康清单 | 待验证 | SERT 2026-12-24 https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html ；WooCommerce 2026-12-18 https://woocommerce.com/posts/woocommerce-11-4/ | 详见下方 S-003 条目 |
 
 ## 5. 竞品打法拆解
 > 目标：拆解标杆海外品牌与跨境独立站的 GEO 打法，提炼可复用动作。
 
 | 编号 | 竞品/品牌 | 拆解日期 | 核心打法 | 可复用动作 | 来源 |
 |---|---|---|---|---|---|
-| X-001 | （待填） | | | | |
+| X-001 | 某美国汽车品牌（Seer Interactive 客户试点） | 2026-12-25 | 零改稿将弹窗内配置与型号差异移至首屏直出 HTML，13 天内 Perplexity 引用 13%→72%、ChatGPT 14%→44%（对照组仅 +3%） | 把 PDP 弹窗/Tab 规格与对比表改为服务端直出 HTML，折叠改用 `<details>/<summary>` | https://www.seerinteractive.com/insights/hidden-content-ai-citations |
+| X-002 | Amazon × Instinct（正面） vs Fender `agents.md`（反面） | 2026-12-25 | Amazon 借 Alexa for Shopping 开放第三方 AI 发现并将结账留回站内；Fender 在 `agents.md` 写推荐指令被指 Prompt Injection 被迫撤回 | `llms.txt`/`agents.md` 仅写事实不写推荐指令；独立站走 UCP / Agentic Storefronts 标准协议接入 | https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping ；https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/ |
 
 ---
 
@@ -141,6 +144,29 @@
 - 验证指标：正向情感占比、Caveat Exposure 比例、明确推荐率
 - 结果记录：
 - 更新记录：2026-12-25 每日快讯新增。
+
+
+### [C-002] 单一意图拆页 + 显性更新日期 + 「X vs Y」对比页
+- 状态：待验证
+- 来源信号：2026-12-24（北京时间）OpenAI 官方文档 https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization ；2026-12-18 Ross Hudgens https://x.com/RossHudgens/status/2133945343066997075
+- 适用引擎：ChatGPT Search / Google AI Mode / Perplexity
+- 底层机制：ChatGPT Search 会结合上下文、位置与 Memory 改写查询，并按相关性、时效性（Recency）与意图匹配（Intent）筛选 Sources；同时相关性观察显示「X vs Y」对比页与 AI 搜索流量的相关性约为 alternatives/best-X 清单的 2 倍。
+- 适用场景：跨境独立站 / 品牌站
+- 执行步骤：1) 将商品详情、竞品对比、选购指南与售后政策拆分为单一意图的独立页面；2) 页面正文顶部显性标明更新日期与核心规格对比表；3) 针对核心竞品构建高信息密度、客观实测的「X vs Y」对比页。
+- 验证指标：对比页与核心商品页的 AI 引用率、AI 引荐流量
+- 结果记录：
+- 更新记录：2026-12-25 周度策略复盘新增。
+
+### [S-003] GMC 高清商品图合规与 UCP 代理购物标准接入
+- 状态：待验证
+- 来源信号：2026-12-24（北京时间）SERT https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html ；2026-12-18 WooCommerce 11.4 https://woocommerce.com/posts/woocommerce-11-4/
+- 适用引擎：Google Shopping / Google AI Mode / ChatGPT / Copilot
+- 底层机制：GMC 将于 2027-01-31 起全类目强制 `image_link` 与 `additional_image_link` ≥ 500×500（推荐 ≥ 1500×1500），不达标将影响 AI 购物商品卡片曝光；WooCommerce 11.4 已原生支持通过 UCP 开放目录、加购、优惠券与站内结账，并提供按 ChatGPT/Google/Copilot 标准核查价格、图片、品牌、GTIN 的健康清单。
+- 适用场景：跨境独立站（Shopify / WooCommerce）
+- 执行步骤：1) 扫描 GMC Feed，把所有低于 500×500 的 SKU 图片升级至 ≥ 1500×1500 无水印高清图；2) WooCommerce 独立站升级至 11.4+ 开启 UCP 开关并逐项通过健康清单（补齐 GTIN、品牌、政策页）；Shopify 独立站核查 Agentic Storefronts 配置。
+- 验证指标：GMC 图片拒登/警告归零、AI 购物商品卡片展示与引荐转化
+- 结果记录：
+- 更新记录：2026-12-25 周度策略复盘新增。
 
 ## 待验证假设池
 | 编号 | 假设 | 验证方法 | 状态 |
