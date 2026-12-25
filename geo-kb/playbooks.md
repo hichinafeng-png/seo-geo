@@ -34,6 +34,7 @@
 | 编号 | 策略 | 状态 | 来源 | 备注 |
 |---|---|---|---|---|
 | T-001 | 价格、库存、规格必须出现在页面可见正文中，不能只放在 JSON-LD 或靠 JS 渲染 | 待验证（单一小样本测试，仅 ChatGPT） | r/SEO 2026-12-17 https://www.reddit.com/r/SEO/comments/1yn71jn/i_asked_chatgpt_for_the_price_on_6_madeup_product/ | 详见下方 T-001 条目 |
+| T-002 | 用真实 AI Agent 端到端实测独立站转化路径（找品→询盘/加购→下单），排查表单蜜罐静默丢单与跨页信息冲突 | 待验证（单站实测 + Clarity 已上线模拟工具） | SEJ / Duane Forrester 2026-12-24 https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/ | 详见下方 T-002 条目 |
 
 ## 3. 第三方共识信源布局
 > 目标：在 AI 高频引用的站外信源（Reddit、测评媒体、评测平台、YouTube 等）建立一致的品牌共识。
@@ -49,6 +50,7 @@
 | 编号 | 策略 | 状态 | 来源 | 备注 |
 |---|---|---|---|---|
 | S-001 | 商品页作为 AI 购物引用主战场：PDP 正文写全规格、适用人群/场景、价格，Feed 补齐可选属性，描述前约 40 词先写品类+核心卖点+差异点 | 待验证 | Growth Memo 2026-12-21 https://www.growth-memo.com/p/citation-churn ；Ahrefs 2026-12-22 https://ahrefs.com/blog/ai-shopping/ | 详见下方 S-001 条目 |
+| S-002 | AI 可见度监控必须同步追踪情感倾向与风险提示率（Caveat Exposure），按引擎分维度排查差评与前提条件槽点 | 待验证（46,621 条英国电商实证样本） | SEJ / Citations.io 2026-12-24 https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/ | 详见下方 S-002 条目 |
 
 ## 5. 竞品打法拆解
 > 目标：拆解标杆海外品牌与跨境独立站的 GEO 打法，提炼可复用动作。
@@ -117,6 +119,28 @@
 - 验证指标：ChatGPT 正确报出价格/库存的比例
 - 结果记录：
 - 更新记录：2026-12-24 全量补扫新增。
+
+### [T-002] 用真实 AI Agent 端到端实测独立站转化路径（排查蜜罐与跨页冲突）
+- 状态：待验证
+- 来源信号：2026-12-24（北京时间）Search Engine Journal（Duane Forrester 实测）https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/
+- 适用引擎：Claude / ChatGPT Agent / Microsoft Clarity Agent Simulations 等所有具备浏览与表单交互能力的 AI Agent
+- 底层机制：常规 robots.txt / Sitemap / Schema 检查只验证「可读性」而非「任务可完成性」。表单插件的反垃圾蜜罐字段在原始 HTML 中伪装成正常输入框，AI Agent 填写提交后服务端返回 200 却静默丢弃；跨页服务/参数口径不一致则导致 Agent 返回自相矛盾的答案。
+- 适用场景：跨境独立站（B2C 结账/客服表单、B2B 询盘表单）
+- 执行步骤：1) 用真实 AI Agent（无登录冷启动）或 Microsoft Clarity Agent Simulations，分别从首页与商品/服务页发起「查价→提交询盘/加购」测试；2) 检查原始 HTML 中的隐藏蜜罐字段是否对 Agent 可见，确保误填时返回明确校验提示或改用非 DOM 伪装防垃圾方案；3) 核对首页、集合页、商品页与 FAQ 的核心参数/服务年限/定价口径完全一致。
+- 验证指标：AI Agent 任务完成率、实际入库询盘/订单数、跨页问答一致率
+- 结果记录：
+- 更新记录：2026-12-25 每日快讯新增。
+
+### [S-002] AI 可见度监控纳入情感倾向与风险提示率（Caveat Exposure）
+- 状态：待验证
+- 来源信号：2026-12-24（北京时间）Search Engine Journal（Josh Tulip / Citations.io 46,621 条英国电商样本研究）https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/
+- 适用引擎：ChatGPT / Gemini / Claude / Perplexity
+- 底层机制：相同提及率下品牌叙事差异极大（如扫地机类目追觅 vs iRobot 可见度 31.09% vs 31.61%，但正向情感 88.33% vs 72.13%、风险提示率 17.50% vs 36.07%）；且不同引擎对负面信息敏感度不同（研究中 Perplexity 负面/提示率 9.06%，显著高于 ChatGPT 3.07%、Gemini 2.36%、Claude 1.77%）。
+- 适用场景：跨境电商品牌站 / 独立站 / 多品类出海卖家
+- 执行步骤：1) 在固定 Prompt 监控表中，为每条品牌提及补充 3 个字段：情感倾向（正/中/负）、是否含风险/前提提示（Caveat）、是否明确推荐；2) 按引擎拆开统计，重点抓取 Perplexity 与 ChatGPT 给出 Caveat 时引用的第三方链接；3) 针对高频差评点（如售后、兼容性、耗材成本），在官网 FAQ、商品页及第三方测评中补充可核验的改进证据与适用边界说明。
+- 验证指标：正向情感占比、Caveat Exposure 比例、明确推荐率
+- 结果记录：
+- 更新记录：2026-12-25 每日快讯新增。
 
 ## 待验证假设池
 | 编号 | 假设 | 验证方法 | 状态 |
