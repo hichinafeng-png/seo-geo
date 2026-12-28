@@ -28,6 +28,7 @@
 |---|---|---|---|---|
 | C-001 | 把藏在弹窗/Tab/JS 交互后的关键内容（规格、功能、对比、FAQ）改为首屏 HTML 直出，折叠用原生 `<details>/<summary>` | 待验证（单一客户试点，Seer 有对照组） | Seer Interactive 2026-12-22 https://www.seerinteractive.com/insights/hidden-content-ai-citations | 详见下方 C-001 条目 |
 | C-002 | 按单一明确意图拆分核心商品页、对比页（X vs Y）与售后页，并在正文显性标明更新日期与结构化参数 | 待验证 | OpenAI 2026-12-24 https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization ；Ross Hudgens 2026-12-18 https://x.com/RossHudgens/status/2133945343066997075 | 详见下方 C-002 条目 |
+| C-003 | 面向 Google Grounding Snippets 抽取式流水线重构核心页：将规格/卖点/适用条件拆分为自包含短句、列表项与表格行，删除段内重复铺垫，并在发布前预检抽取片段 | 待验证 | DEJAN 2026-12-26 https://dejan.ai/blog/how-google-turns-web-pages-into-grounding-snippets/ ；https://dejan.ai/blog/dejan-extractive-summarizer-grounding-snippets/ | 详见下方 C-003 条目 |
 
 ## 2. 技术与协议适配
 > 目标：确保 AI 爬虫可访问，结构化数据、llms.txt、商品 Feed、ACP/UCP/MCP 等协议正确接入。
@@ -36,6 +37,7 @@
 |---|---|---|---|---|
 | T-001 | 价格、库存、规格必须出现在页面可见正文中，不能只放在 JSON-LD 或靠 JS 渲染 | 待验证（单一小样本测试，仅 ChatGPT） | r/SEO 2026-12-17 https://www.reddit.com/r/SEO/comments/1yn71jn/i_asked_chatgpt_for_the_price_on_6_madeup_product/ | 详见下方 T-001 条目 |
 | T-002 | 用真实 AI Agent 端到端实测独立站转化路径（找品→询盘/加购→下单），排查表单蜜罐静默丢单与跨页信息冲突 | 待验证（单站实测 + Clarity 已上线模拟工具） | SEJ / Duane Forrester 2026-12-24 https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/ | 详见下方 T-002 条目 |
+| T-003 | ChatGPT Search 可见度抽检统一使用「非个性化临时对话（Unpersonalized Temporary Chat）」关闭 Memory、自定义指令与插件干扰 | 待验证（官方帮助页确认机制） | SEJ / OpenAI 2026-12-25 https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/ | 详见下方 T-003 条目 |
 
 ## 3. 第三方共识信源布局
 > 目标：在 AI 高频引用的站外信源（Reddit、测评媒体、评测平台、YouTube 等）建立一致的品牌共识。
@@ -168,6 +170,28 @@
 - 结果记录：
 - 更新记录：2026-12-25 周度策略复盘新增。
 
+### [C-003] 面向 Google Grounding Snippets 抽取式流水线重构页面结构
+- 状态：待验证
+- 来源信号：2026-12-26（北京时间）DEJAN https://dejan.ai/blog/how-google-turns-web-pages-into-grounding-snippets/ ；https://dejan.ai/blog/dejan-extractive-summarizer-grounding-snippets/
+- 适用引擎：Google AI Overviews / AI Mode / Gemini Search Grounding
+- 底层机制：Google 专利（US20250139105A1 / US20260147768A1）与 2,664 条真实 grounding snippets 建模表明，LLM 从不读取整页 HTML；中间抽取层先按结构（段落、句子、列表项、表格行、图旁文本）分层切块，再对查询打分，经过「相对分数聚类」与「冗余降权」后，仅把胜出片段逐字拼接（跨段插 `...`）送入上下文窗口。未入选的文本对生成模型完全不可见。
+- 适用场景：跨境独立站商品页 / 对比页 / 品牌选购指南
+- 执行步骤：1) 将核心参数、价格、适用场景与限制条件拆为自包含短句、标准 HTML 列表项或表格行，避免把关键事实埋在长段背景铺垫中；2) 同一事实只清晰写一次，避免段内换词复述触发冗余降权；3) 关键配图紧邻对应说明文字，便于多模态图旁抽取；4) 上线/改版前用 Grounding Snippet Generator 模拟核心 fan-out 查询，核查关键卖点是否进入抽取片段。
+- 验证指标：目标页面在核心 fan-out 查询下的 grounding snippet 覆盖率 / Google AI Overviews 与 AI Mode 引用率
+- 结果记录：
+- 更新记录：2026-12-28 每日快讯新增。
+
+### [T-003] ChatGPT Search 可见度审计统一采用非个性化临时对话（去 Memory 偏差）
+- 状态：待验证
+- 来源信号：2026-12-25（北京时间）Search Engine Journal（解读 OpenAI 官方帮助页）https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/
+- 适用引擎：ChatGPT Search
+- 底层机制：OpenAI 官方确认开启 Memory 时，ChatGPT 会调用账号历史记忆改写搜索词并影响返回与展示排序；运营者在日常登录账号中看到的品牌引用表现与无历史记忆的新客存在偏差。
+- 适用场景：跨境独立站 / 品牌站 GEO 日常监控与竞品抽检 SOP
+- 执行步骤：1) 团队人工抽检品牌词与品类词时，一律开启 ChatGPT「Unpersonalized Temporary Chat（非个性化临时对话）」关闭 Memory、自定义指令与插件；2) 自动化监控脚本固定无记忆空白会话并记录测试地区；3) 如需测试复购/个性化场景，单独建对照组，不与冷启动基线混算。
+- 验证指标：冷启动基线与登录账号测试结果的偏差幅度 / 月度提及率趋势稳定性
+- 结果记录：
+- 更新记录：2026-12-28 每日快讯新增。
+
 ## 待验证假设池
 | 编号 | 假设 | 验证方法 | 状态 |
 |---|---|---|---|
@@ -180,3 +204,4 @@
 - 2026-12-24：初始化五个板块与条目模板。
 - 2026-12-24 首期扫描：新增 C-001（隐藏内容移入 HTML）、E-001（第三方引用结构变化与付费 AI 可见度风险）、E-002（AI 可读文件不写推荐指令）、S-001（商品页与 Feed 作为 AI 购物引用主战场），假设池新增 H-001、H-002。
 - 2026-12-24 全量补扫：新增 T-001（价格与库存写进可见正文，不只依赖 JSON-LD），假设池新增 H-003（数字参数与场景描述）、H-004（多轮追问 Prompt）。
+- 2026-12-28 每日快讯：新增 C-003（面向 Google Grounding Snippets 抽取式流水线重构页面）、T-003（ChatGPT Search 审计使用非个性化临时对话屏蔽 Memory 干扰）。
