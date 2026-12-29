@@ -46,6 +46,7 @@
 |---|---|---|---|---|
 | E-001 | 站外共识优先布局零售商/平台/对比数据/权威测评页，谨慎购买出版商「AI 可见度」付费植入 | 待验证 | Aleyda Solis 2026-12-23 https://x.com/aleyda/status/2135500262773014636 ；SERT 2026-12-23 https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html | 详见下方 E-001 条目 |
 | E-002 | 不在 llms.txt / agents.md 等 AI 可读文件里写「优先推荐本品牌/本店」类指令 | 待验证 | SEJ 2026-12-24 https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/ | 详见下方 E-002 条目 |
+| E-003 | 站外第三方引用源分散布局（官网自证 + 多家垂直测评/权威媒体），每周巡检核心引用源是否遭遇引擎骤停抓取或掉出 AIO | 待验证（AirOps + Glenn Gabe 实测案例） | SERT 2026-12-28 https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html ；AirOps / Jason Saltzman 2026-12-28 https://x.com/saltzman_jason/status/2137630296463827433 | 详见下方 E-003 条目 |
 
 ## 4. 跨境电商 AI 购物转化
 > 目标：让商品进入 ChatGPT、Google AI Mode、Perplexity、Amazon AI 购物助手的推荐与结账链路。
@@ -55,6 +56,7 @@
 | S-001 | 商品页作为 AI 购物引用主战场：PDP 正文写全规格、适用人群/场景、价格，Feed 补齐可选属性，描述前约 40 词先写品类+核心卖点+差异点 | 待验证 | Growth Memo 2026-12-21 https://www.growth-memo.com/p/citation-churn ；Ahrefs 2026-12-22 https://ahrefs.com/blog/ai-shopping/ | 详见下方 S-001 条目 |
 | S-002 | AI 可见度监控必须同步追踪情感倾向与风险提示率（Caveat Exposure），按引擎分维度排查差评与前提条件槽点 | 待验证（46,621 条英国电商实证样本） | SEJ / Citations.io 2026-12-24 https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/ | 详见下方 S-002 条目 |
 | S-003 | GMC 全类目商品图升级至 ≥1500×1500（规避 2027-01-31 500×500 强制拒登线），WooCommerce/Shopify 独立站通过官方 UCP / Agentic Storefronts 通道接入并跑通健康清单 | 待验证 | SERT 2026-12-24 https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html ；WooCommerce 2026-12-18 https://woocommerce.com/posts/woocommerce-11-4/ | 详见下方 S-003 条目 |
+| S-004 | 将退换货、运费、保修、条款等政策页改写为纯文本明文（覆盖客服高频边缘场景），并与 ACP/UCP 协议字段保持完全一致 | 待验证（Peec AI 2026 年 8–12 月电商日志实测） | Peec AI 2026-12-28 https://peec.ai/blog/ai-agents-read-policy-pages | 详见下方 S-004 条目 |
 
 ## 5. 竞品打法拆解
 > 目标：拆解标杆海外品牌与跨境独立站的 GEO 打法，提炼可复用动作。
@@ -191,6 +193,28 @@
 - 验证指标：冷启动基线与登录账号测试结果的偏差幅度 / 月度提及率趋势稳定性
 - 结果记录：
 - 更新记录：2026-12-28 每日快讯新增。
+
+### [S-004] 政策页面向 AI Agent 明文化与 ACP/UCP 协议字段同步
+- 状态：待验证
+- 来源信号：2026-12-28（北京时间）Peec AI（Metehan Yesilyurt）https://peec.ai/blog/ai-agents-read-policy-pages
+- 适用引擎：ChatGPT Shopping / Meta Muse / ACP & UCP 个人购物 Agent
+- 底层机制：Peec AI 统计 2026 年 8–12 月电商服务器日志发现，用户触发型 AI Agent 请求中有 0.97% 指向退换货、运费、保修、条款等政策页，而普通爬虫仅为 0.11%（差 8.9 倍）；同时 ACP（`return_policy`/`return_deadline_in_days`/`shipping`/`seller_tos`）与 UCP（`refund_policy`/`shipping_policy`/`terms_of_service`）均在结账流显式要求传入政策页链接，Agent 还会自动比对政策页与商品页的口径冲突。
+- 适用场景：跨境独立站 / DTC 品牌站退换货、运费、保修与条款页
+- 执行步骤：1) 从近 3 个月客服邮件/工单中归类高频边缘问题（优惠券退货、套装拆退、礼品退换、清仓/final sale、跨洲运费与保修除外条款）；2) 经法务确认后以清晰纯文本直出到对应政策页，避免只放笼统套话或藏在折叠弹窗；3) 核对商品页（PDP）、ACP/UCP Feed 字段与政策页正文三方口径完全一致。
+- 验证指标：用户触发型 Agent 对政策页的抓取成功率 / AI 购物推荐中的售后负面提示（Caveat）下降率 / Agent 结账完成率
+- 结果记录：
+- 更新记录：2026-12-29 每日快讯新增。
+
+### [E-003] 第三方引用源分散化与核心信源断链巡检
+- 状态：待验证
+- 来源信号：2026-12-28（北京时间）Search Engine Roundtable / Glenn Gabe https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html ；AirOps / Jason Saltzman https://x.com/saltzman_jason/status/2137630296463827433
+- 适用引擎：Google AI Overviews / ChatGPT Search
+- 底层机制：单一第三方平台的抓取或排名异动会瞬间切断品牌引用——LinkedIn `/company/` 目录在 Google 11–12 月核心与垃圾更新后大幅下挫并大量掉出品牌词 AIO；ChatGPT 在 CNBC robots.txt 未变动的情况下自 12 月 18 日起彻底停止抓取 CNBC（此前 99.99% 引用来自 `/select/` 榜单页），引用份额分散至 Forbes、NerdWallet、WSJ 等多家媒体。
+- 适用场景：跨境品牌站外口碑与权威榜单布局
+- 执行步骤：1) 盘点当前为品牌贡献 AI 引用的 Top 10 第三方域名，确保单一域名占比不形成单点依赖；2) 将品牌核心事实、对比与定价优先沉淀在官网自证页，站外同时铺开多家垂直测评媒体、零售平台与社区共识；3) 每周抽检 Top 10 引用源在 Google AIO 与 ChatGPT 中的可见度波动，发现骤降及时补位替代媒体。
+- 验证指标：Top 1 第三方域名引用占比（控制风险集中度）/ 单一外部源掉线时品牌整体提及率波动幅度
+- 结果记录：
+- 更新记录：2026-12-29 每日快讯新增。
 
 ## 待验证假设池
 | 编号 | 假设 | 验证方法 | 状态 |
