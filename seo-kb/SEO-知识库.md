@@ -3,33 +3,29 @@
 只收价值为「高」的内容，按主题组织。每条写结论、证据、怎么做、来源，以及首次收录和最后更新日期。新内容先和已有条目比对，相同的补来源，有冲突的写明分歧，过时的标「已过时」。
 
 ## 最近更新（最近 7 天）
-- 2026-11-26 晚班更新：[2026 年 11 月核心更新：11 月 10 日开始、最长两周，对比基线避开黑五周](#2026-年-11-月核心更新11-月-10-日开始最长两周对比基线避开黑五周)（补 SISTRIX 英国 7,532 个域名的可见度份额：没有行业大挪移，YouTube 是最大单一变量；参考站和出版商份额小幅让给平台和机构）、[AI 概览法国上线前后对比：有的站点击率腰斩，有的不受影响，平均排名会抖动](#ai-概览法国上线前后对比有的站点击率腰斩有的不受影响平均排名会抖动)（补 Ahrefs 三个月关键词级数据：有概览查询净点击率约 -24.4%）
-- 2026-11-26 早班新增：[按地理区域复制库存页不如在单页展示分区库存](#按地理区域复制库存页不如在单页展示分区库存)、[大型家政品牌在 Google 上反复出现的六个习惯：专一品类、评论率和多店覆盖](#大型家政品牌在-google-上反复出现的六个习惯专一品类评论率和多店覆盖)；更新：[本地多网点：一店一资料一页一号，评论增速与市内地址比历史总评更关键](#本地多网点一店一资料一页一号评论增速与市内地址比历史总评更关键)（补 A1 的 30 天评论增量和 2–5 英里覆盖半径观察）
-- 2026-11-25 早班新增：[2026 年 12 月核心更新已预告，尚未开始，重点是复杂问题理解和个性化结果](#2026-年-12-月核心更新已预告尚未开始重点是复杂问题理解和个性化结果)、[Google 上线 Search Ranking Hub：说明预告规则，并在 Search Console 提交排名反馈](#google-上线-search-ranking-hub说明预告规则并在-search-console-提交排名反馈)；更新：[2026 年 11 月核心更新：11 月 10 日开始、最长两周，对比基线避开黑五周](#2026-年-11-月核心更新11-月-10-日开始最长两周对比基线避开黑五周)（已于北京时间 2026-11-24 22:03 完成，历时约 14 天；完成后先再观察至少一周，并避开节日周噪声）
-- 2026-11-24 晚班新增：[AI 概览中首条内嵌链接落到答案前三分之一的比例两个月下降约 25 个百分点](#ai-概览中首条内嵌链接落到答案前三分之一的比例两个月下降约-25-个百分点)
-- 2026-11-24 早班新增：[返回按钮劫持政策新增 FAQ：Discover 和站外浏览器返回也适用，打开外部 App 不适用](#返回按钮劫持政策新增-faqdiscover-和站外浏览器返回也适用打开外部-app-不适用)、[AI Mode 可把 Wallet、Drive 和 Gemini 接入 Personal Intelligence，AI 概览也会带上近期搜索上下文](#ai-mode-可把-walletdrive-和-gemini-接入-personal-intelligenceai-概览也会带上近期搜索上下文)、[Google 补登一批既有但此前未公开的爬虫和用户触发抓取器，并修正 APIs-Google 的 UA](#google-补登一批既有但此前未公开的爬虫和用户触发抓取器并修正-apis-google-的-ua)；更新：[2026 年 11 月核心更新：11 月 10 日开始、最长两周，对比基线避开黑五周](#2026-年-11-月核心更新11-月-10-日开始最长两周对比基线避开黑五周)（仍为进行中，MozCast 11-23 为 114°；Lily 观察到大规模模板子目录下跌、主产品页相对稳住）、[Search Profiles 已在更多国家开放认领，已认领资料可手动添加 LinkedIn](#search-profiles-已在更多国家开放认领已认领资料可手动添加-linkedin)（Lily 资料已显示 Threads 与 LinkedIn）、[GBP 修改信息要求 EIN，餐厅可关第三方订餐](#gbp-修改信息要求-ein餐厅可关第三方订餐)（预约和订位也可自行开关）
-- 2026-11-23 晚班新增：[Search Profiles 已在更多国家开放认领，已认领资料可手动添加 LinkedIn](#search-profiles-已在更多国家开放认领已认领资料可手动添加-linkedin)、[Discover 里同一实体的兴趣分数因读者而异，高分在离开信息流后下降更快](#discover-里同一实体的兴趣分数因读者而异高分在离开信息流后下降更快)；更新：[2026 年 11 月核心更新：11 月 10 日开始、最长两周，对比基线避开黑五周](#2026-年-11-月核心更新11-月-10-日开始最长两周对比基线避开黑五周)（状态仍为进行中，MozCast 11-22 为 118°）、[排名工具数据被 Google「无关结果」污染：9 月 17 日起，第 9 名以后的波动先人工核实](#排名工具数据被-google无关结果污染9-月-17-日起第-9-名以后的波动先人工核实)（补 SEJ：桌面端几乎不受影响，登录墙恢复后仍约 1%）
-- 2026-11-21 早班新增：[11 月知识图谱刷新删掉约一成 Person 实体，分数 24 保护不了空白重复项](#11-月知识图谱刷新删掉约一成-person-实体分数-24-保护不了空白重复项)；更新：[2026 年 11 月核心更新：11 月 10 日开始、最长两周，对比基线避开黑五周](#2026-年-11-月核心更新11-月-10-日开始最长两周对比基线避开黑五周)（Glenn 11 月 20 日：工具与 GSC 更对齐，他预计下周初结束，官方仍未标记完成）、[排名工具数据被 Google「无关结果」污染：9 月 17 日起，第 9 名以后的波动先人工核实](#排名工具数据被-google无关结果污染9-月-17-日起第-9-名以后的波动先人工核实)（补 SEL 投毒识别清单，以及 Nozzle 记录的 11 月 18 日约 10 小时采集中断）
-- 2026-11-20 晚班新增：[Google 已发布 10 月 Schema 使用统计：采用高度集中，mainEntity 等进入千万域名档](#google-已发布-10-月-schema-使用统计采用高度集中mainentity-等进入千万域名档)
-- 2026-11-20 午班新增：[Google 建议少做通用 Top 10 榜单，改用一手经验回答具体问题，并用业务结果衡量](#google-建议少做通用-top-10-榜单改用一手经验回答具体问题并用业务结果衡量)、[一例目录站三个月 Google 日点击从 31 涨到 330：先砍再加、亲手测评、不买外链](#一例目录站三个月-google-日点击从-31-涨到-330先砍再加亲手测评不买外链)；更新：[按结果页认可的页面类别做内容，榜单文要写清评选方法](#按结果页认可的页面类别做内容榜单文要写清评选方法)（补 Think with Google 对通用 Top 10 榜单和一手经验的官方营销建议）
-- 2026-11-20 早班新增：[桌面搜索已全球推出可折叠侧边栏，用来回到 AI Mode 对话](#桌面搜索已全球推出可折叠侧边栏用来回到-ai-mode-对话)、[不要只凭 AI 可见度决定删留：一例中删博客后 AI 展示约降 62%，自然点击约升 14%](#不要只凭-ai-可见度决定删留一例中删博客后-ai-展示约降-62自然点击约升-14)
-- 2026-11-19 早班新增：[能持续获链的内容是数据追踪和工具，普通博文中位数差很远（535 站研究）](#能持续获链的内容是数据追踪和工具普通博文中位数差很远535-站研究)、[地图包里，真实商号里的行业词比精确匹配域名更重要](#地图包里真实商号里的行业词比精确匹配域名更重要)；更新：[高意向本地查询中 AI 概览可取代地图包，推荐名单常与包内商家不一致](#高意向本地查询中-ai-概览可取代地图包推荐名单常与包内商家不一致)（补 Noah 对概览压在地图包上方、来电难以追踪和多城市真实资料的观察）
-- 2026-11-17 晚班新增：[要让 Google-Agent 完成站内操作：按 UA、官方 IP 和可选签名在 CDN/WAF 放行](#要让-google-agent-完成站内操作按-ua官方-ip-和可选签名在-cdnwaf-放行)；更新：[迁移到 CDN 会让 Google 抓取暴增：预热缓存、放行已验证爬虫，临时降速用 429/503](#迁移到-cdn-会让-google-抓取暴增预热缓存放行已验证爬虫临时降速用-429503)（交叉引用 Google-Agent 放行指南，勿与 Googlebot 规则混用）
-- 2026-11-17 早班新增：[Search Analytics API 现已支持品牌查询、网页多模态和多国家/多设备筛选](#search-analytics-api-现已支持品牌查询网页多模态和多国家多设备筛选)；更新：[2026 年 11 月核心更新：11 月 10 日开始、最长两周，对比基线避开黑五周](#2026-年-11-月核心更新11-月-10-日开始最长两周对比基线避开黑五周)（补中段观察：讨论偏淡、个别 YMYL/模板页下跌，以及「仅 AIO + 前 3 名」波动口径不同）
+- 2026-12-30 新增：[Google 提示托管在 GitHub 域名的站点更易触发谨慎索引](#google-提示托管在-github-域名的站点更易触发谨慎索引)、[Publisher Center 文档更新与 YouTube Shopping 商家准入标准](#publisher-center-文档更新与-youtube-shopping-商家准入标准)、[Google 建议免费工具少而精、难复制](#google-建议免费工具少而精难复制)、[Sedo 2027-01-01 起停止中国/印度/澳大利亚等国卖家出售权限](#sedo-2027-01-01-起停止中国印度澳大利亚等国卖家出售权限仍可买经纪停放)、[ICANN 向注册商 Gname 发出违约通知](#icann-向注册商-gname-发出违约通知)；更新：[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)（补西语 20 品牌实测首页仅剩 3 家）、[Google 人工处罚「重大垃圾问题（Major spam problems）」升温](#google-人工处罚重大垃圾问题major-spam-problems升温)、[Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询](#google-ai-overviews-与-ai-mode-追问框上线自动补全内嵌类正文描述型广告增多以及-google-shopping-改用-llm-按购买场景聚类查询)（补 AIO 类正文广告与 Shopping 场景聚类）、[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-12-30-尚未宣布开始)（截至 12-30 尚未宣布开始）
+- 2026-12-29 新增：[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-12-30-尚未宣布开始)、[Google 2026 年共确认 10 次官方算法更新](#google-2026-年共确认-10-次官方算法更新4-核心-5-垃圾-1-discover同比-150)、[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)、[Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询](#google-ai-overviews-与-ai-mode-追问框上线自动补全内嵌类正文描述型广告增多以及-google-shopping-改用-llm-按购买场景聚类查询)、[Semrush 100 万非品牌词实证：高传播原创研究可绕过单站 robots.txt 进入 LLM 训练语料](#semrush-100-万非品牌词实证高传播原创研究可绕过单站-robotstxt-进入-llm-训练语料)
+- 2026-12-28 新增：[圣诞期间 GBP 大规模集中封禁](#圣诞期间-gbp-大规模集中封禁ser-报道-12-23-单日-350systemic-digital-3091-个中-1431-个被封)、[Google 人工处罚「重大垃圾问题（Major spam problems）」升温](#google-人工处罚重大垃圾问题major-spam-problems升温)；更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（Duane Forrester：延迟官宣叠加垃圾更新，12-02 至 12-16 的流量归因需重算）
+- 2026-12-27 新增：[页面级 51+ 外链与 AIO 引用相关（Page One Power）](#页面级-51-外链与-aio-引用相关page-one-power)、[BuzzStream 1,270 万封 Digital PR 邮件基准](#buzzstream-1270-万封-digital-pr-邮件基准平均回复率-074)、[记者邮箱规律猜测 45.5% 错误率](#记者邮箱规律猜测-455-错误率)；更新：[圣诞期间 GBP 大规模集中封禁](#圣诞期间-gbp-大规模集中封禁ser-报道-12-23-单日-350systemic-digital-3091-个中-1431-个被封)（12-27 一线交叉印证批量停权）
+- 2026-12-26 更新：[非官方 GSC MCP 经 John Mueller 12-24 确认非官方且将下线](#非官方-gsc-mcpsearchconsolegoogleapiscommcp经-john-mueller-12-24-确认非官方且将下线长期集成应使用官方-search-console-api)（12-25 文档页已下线，端点暂仍可调）、[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（收官满 7 天后 MozCast 12-25 仍为 102°）
+- 2026-12-25 新增：[Google 自愿撤回对 SerpApi 的诉讼](#google-自愿撤回对-serpapi-的诉讼12-17无偏见撤诉桌面未登录结果第-4-页起登录墙仍存在)、[非官方 GSC MCP 经 John Mueller 12-24 确认非官方且将下线](#非官方-gsc-mcpsearchconsolegoogleapiscommcp经-john-mueller-12-24-确认非官方且将下线长期集成应使用官方-search-console-api)；更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（12-02 开始、12-08～09 叠加垃圾更新、12-16 确认、12-18 完成）
+- 2026-12-24 更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（由「已预告，尚未开始」更正为已实际开始并完成）；[非官方 GSC MCP](#非官方-gsc-mcpsearchconsolegoogleapiscommcp经-john-mueller-12-24-确认非官方且将下线长期集成应使用官方-search-console-api)（Mueller 12-24 确认非官方且将下线）
 
 ## 目录
 1. [Google 官方动态与算法更新](#google-官方动态与算法更新)
 2. [抓取与索引](#抓取与索引)
 3. [技术 SEO](#技术-seo)
 4. [外链](#外链)
-5. [本地 SEO](#本地-seo)
-6. [内容与 E-E-A-T](#内容与-e-e-a-t)
-7. [多语言与国际 SEO](#多语言与国际-seo)
-8. [电商与购物结果](#电商与购物结果)
-9. [Bing 与其他搜索引擎](#bing-与其他搜索引擎)
-10. [工具与工作流](#工具与工作流)
-11. [数据与研究](#数据与研究)
-12. [衡量与归因](#衡量与归因)
+5. [外链、Digital PR 与站外信号](#外链digital-pr-与站外信号)
+6. [本地 SEO](#本地-seo)
+7. [内容与 E-E-A-T](#内容与-e-e-a-t)
+8. [多语言与国际 SEO](#多语言与国际-seo)
+9. [电商与购物结果](#电商与购物结果)
+10. [Bing 与其他搜索引擎](#bing-与其他搜索引擎)
+11. [工具与工作流](#工具与工作流)
+12. [数据与研究](#数据与研究)
+13. [衡量与归因](#衡量与归因)
+14. [域名与合规风险](#域名与合规风险)
 
 ---
 
@@ -57,12 +53,46 @@
 - 来源补充（2026-11-26）：SISTRIX（Steve Paine），页面发布 2026-11-11、本次修改 2026-11-26 20:09，https://www.sistrix.com/blog/november-2026-core-update-radar-visibility-analysis/ ；@sistrix，https://x.com/sistrix/status/2125926258361893114
 - 首次收录：2026-11-11；最后更新：2026-11-26
 
-### 2026 年 12 月核心更新已预告，尚未开始，重点是复杂问题理解和个性化结果
-- 结论：Google 在 11 月核心更新完成后约一小时，于北京时间 2026-11-24 23:03（2026-11-24T15:03:11Z）在搜索状态面板预告了 December 2026 core update。它还没有开始推送，也没有公布开始日期；官方只说安排在 2026 年 12 月发布，适用于 Google 搜索覆盖的所有地区和语言。预告的方向是：更好地理解和排序相关内容（包括更长、更复杂的问题），以及改进已开启个性化的用户所看到的个性化结果。一般核心更新指南仍然适用。状态页上已经出现这条目标，但不等于正在滚动推送。
+### 2026 年 12 月核心更新：12 月 2 日开始、12 月 18 日完成，期间叠加垃圾更新
+- 结论：Google 在 11 月核心更新完成后约一小时，于北京时间 2026-11-24 23:03（2026-11-24T15:03:11Z）在搜索状态面板预告了 December 2026 core update。预告当时尚未开始推送，也没有公布开始日期；官方只说安排在 2026 年 12 月发布，适用于 Google 搜索覆盖的所有地区和语言。预告的方向是：更好地理解和排序相关内容（包括更长、更复杂的问题），以及改进已开启个性化的用户所看到的个性化结果。一般核心更新指南仍然适用。补充（2026-12-25）：这次更新已实际于 2026-12-02 开始，中间叠加 2026-12-08～09 垃圾更新，Google 直到 2026-12-16 才在状态面板确认，并于 2026-12-18 完成。11-24 只是预告日，不能再写成「已预告，尚未开始」。
 - 证据：搜索状态面板原文："Preannounced the December 2026 core update, which focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on. This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates applies. This update is scheduled to be released in December 2026." Google 发言人三次向 Barry Schwartz 确认：还没有日期，「会在开始推送当天按惯例宣布」，「不是马上开始」（"We don't have a date yet -- we will announce it as usual the day it starts rolling out. It's not imminent."）。同一天发布的《How to stay informed on Google Search ranking updates》说明，可能造成大范围排名波动的核心更新属于会发出通知的「显著排名变化」；若英国用户可能经历显著排名变化，还会按 CMA 对 Google 的公平排名要求提前通知。Lily Ray 提到，CMA 公平排名规则将于 2026 年 12 月 17 日生效，显著排名变化至少要提前 15 个工作日公告；若这次预告与 CMA 有关，按她的推算更新大概不会早于 2026 年 12 月 15 日开始。这是她根据规则做的推算，不是官方开始日。
-- 怎么做：不要把状态页上的 12 月条目当成已经在推送。先按页面、查询、国家导出并保存当前 Search Console 基线，等官方宣布开始后再进入观察模式。内容上提前检查重要页面是否能完整回答更长、更具体的问题，而不是只覆盖短词。个性化结果取决于用户是否开启个性化，站点改不了这项产品开关，但解读排名波动时要把登录用户看到的结果可能更个人化考虑进去。12 月 15 日只是 Lily 的推算，实际开始日仍以状态面板当日宣布为准。
+- 怎么做：更新已于 2026-12-02 开始、12-18 完成。完成后至少再观察一整周，再用 GSC 对比更新前完整一周与收官后完整一周；把 12-08～09 垃圾更新和圣诞季单独切开。内容上检查重要页面是否能完整回答更长、更具体的问题，而不是只覆盖短词。个性化结果取决于用户是否开启个性化，站点改不了这项产品开关，但解读排名波动时要把登录用户看到的结果可能更个人化考虑进去。12 月 15 日只是 Lily 当时的推算，实际开始日以状态面板为准，现已确认为 12-02。
 - 来源：Google 搜索状态面板，2026-11-24，https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X ；SER（Barry Schwartz），2026-11-24，https://www.seroundtable.com/google-december-2026-core-update-42615.html ；SEJ（Matt G. Southern），2026-11-24，https://www.searchenginejournal.com/google-december-2026-core-update/598760/ ；@Marie_Haynes，2026-11-25，https://x.com/Marie_Haynes/status/2125263549446635786 ；@rustybrick，https://x.com/rustybrick/status/2125282297519956286 、https://x.com/rustybrick/status/2125248912373985751 ；@lilyraynyc，https://x.com/lilyraynyc/status/2125321716532732253 ；引用链接：https://developers.google.com/search/docs/appearance/core-updates 、https://developers.google.com/search/docs/ranking/stay-informed 、https://www.gov.uk/find-digital-markets-measures/google-search-fair-ranking-conduct-requirement
-- 首次收录：2026-11-25；最后更新：2026-11-25
+- 补充（2026-12-25）：状态面板确认 December 2026 core update 于 2026-12-02 发布，12-16 才在面板确认，12-18 05:09 ET（北京时间 18:09）完成，历时 16 天；中间夹 12-08～09 垃圾更新（约 28 小时，全球、全语言）。SISTRIX 德国约 8,400 个域名：前 1,000 名中 618 跌、382 涨；X −34%、LinkedIn −20%、Reddit −12%；YouTube +13%。大位移出现在最后一周及 12-18 之后。怎么做：GSC 用更新前完整一周（11-25～12-01）对比收官后完整一周（12-19～12-25），拆品牌/非品牌、国家、设备，单独标出 12-08～09 与圣诞季；不要把 12-02 至 12-16 尚未官宣窗口的波动全部归到「尚未开始」。
+- 来源补充（2026-12-25）：Google 搜索状态面板，https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X ；December 2026 spam update，https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z ；SISTRIX，https://www.sistrix.de/news/google-core-update-dezember-2026/ ；@glenngabe，https://x.com/glenngabe/status/2133243293018599454
+- 补充（2026-12-26）：收官已过 7 天，但 12-25 MozCast 仍高达 102°，日本市场 12-26 Google 变动值报 6.7。怎么做上补充：以 GSC「12-19~25」对比「11-25~12-01」做更新后首轮干净复盘，避开节假日单日噪音仓促改站。
+- 来源补充（2026-12-26）：MozCast，https://mozcast.com/ ；Algoroo，https://algoroo.com/ ；@tkashiwazaki2，https://x.com/tkashiwazaki2/status/2136580767899943414
+- 补充（2026-12-28）：前 Bing 站长工具负责人 Duane Forrester 指出，12 月核心更新实际始于 12-02，直到 12-16（结束前 2 天）才官宣且期间叠加垃圾更新，导致此前基于 12-02 至 12-16 的所有流量归因均需重算。怎么做：以 12-01 前为基线重新切片 12-02–12-18 叠加窗口，分别核查内容质量与垃圾政策触线。
+- 来源补充（2026-12-28）：@DuaneForrester，https://x.com/DuaneForrester/status/2137261547097559326 ；Google Search Status，https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
+- 首次收录：2026-11-25；最后更新：2026-12-28
+
+### 2027 年 1 月核心更新预告（12-16 预告，聚焦内容评估、时效性与较长复杂问题，截至 12-30 尚未宣布开始）
+- 结论：Google 于 2026-12-16 在搜索状态面板预告 January 2027 core update。重点是改进内容评估，包括新鲜度（freshness），尤其针对更长、更复杂的问题；计划 2027 年 1 月发布。截至 2026-12-30，官方状态面板仍维持「已预告、预计 2027 年 1 月发布」，过去窗口无状态变更，尚未宣布开始。社区曾猜测该更新或已提前暗跑，但官方未确认，不能把猜测写成已启动。
+- 证据：状态面板事件页与 `incidents.json`；12-27、12-29、12-30 日报均核对面板：最新仍为 12-16 预告的 January 2027 core update 与 12-18 收官的 December 2026 core update。12-28 有站长反馈展示量断崖叠加 MozCast 高波动，属待观察，不是官方开始标记。
+- 怎么做：不要把 12-16 预告当成已经在推送。1 月更新前先建立 GSC 基线，盘点核心常青页的实际更新时间、数据日期和过时表述；只做真实更新，不改日期伪装新鲜度。更新进行中不做大规模改版、迁移或批量 noindex。12 月受损站点的整改效果需待 1 月更新后验证。
+- 来源：Google 搜索状态面板，2026-12-16，https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp ；Dashboard JSON，https://status.search.google.com/incidents.json ；社区猜测（待观察，非正式开始），https://x.com/gaganghotra_/status/2137238880911036538 、https://x.com/BryansBlog/status/2137240312078909463
+- 首次收录：2026-12-29；最后更新：2026-12-30
+
+### Google 2026 年共确认 10 次官方算法更新（4 核心 + 5 垃圾 + 1 Discover，同比 +150%）
+- 结论：2026 年 Google 共确认 10 次官方算法更新：4 次核心更新、5 次垃圾更新与 1 次 Discover 核心更新。2025 年仅 4 次，同比 +150%。分歧：鈴木謙一 12-28 年终复盘统计为 9 次；12-29 以 Google Search Status、Search Engine Land 与 SER 交叉核对后，知识库采用 10 次口径，并保留 9 次说法作为分歧。
+- 证据：Google Search Status `incidents.json`；Search Engine Land 2026 年回顾写明 5 core updates and 5 spam updates 的标题口径，正文与 SER 信息图交叉后整理为 4 核心 + 5 垃圾 + 1 Discover；SER 信息图。12-16 面板记录只是 2027 年 1 月核心更新预告，不是 2026 年第 11 次已开始更新。
+- 怎么做：把高频波动当作常态。把 2026 全年更新节点与 GSC 曲线对齐，先区分「算法掉词」与「AI 摘要分流」。1 月更新发布前先建立数据基线，慎重安排全站大改版，先按目录复盘 11–12 月受损页。
+- 来源：Google Search Status，https://status.search.google.com/incidents.json ；Search Engine Land，https://searchengineland.com/google-algorithm-updates-2026-in-review-5-core-updates-and-5-spam-updates-504742 ；SER，https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html ；分歧来源：海外SEO情報ブログ（鈴木謙一），https://www.suzukikenichi.com/blog/seo-weekly-update-december-2026-week4/ ；@hontaku，https://x.com/hontaku/status/2137327450564768109
+- 首次收录：2026-12-29；最后更新：2026-12-29
+
+### Google 自愿撤回对 SerpApi 的诉讼（12-17，无偏见撤诉）；桌面未登录结果第 4 页起登录墙仍存在
+- 结论：Google 已于 2026-12-17（美国时间）自愿撤回对 SerpApi 的诉讼，属无偏见撤诉，不妨碍日后重新起诉；Google 称保留法律选项。旧口径「SerpApi 须于 2027-01-11 前回应」已失效。撤诉不等于抓取放开：12-16 起桌面端未登录用户翻到第 4 页会被要求登录，第三方只能稳定拿到前 30 名。DataForSEO、SearchApi 称已绕过并恢复至 100 名，但 SEO Südwest 指出仍有 SERP 投毒风险。
+- 证据：SER 报道 Google 撤诉；周报 12-25 全量清洗版更正旧版回应期限；Semrush 12-18 说明过滤掉大部分投毒结果，仍有少量漏网，并建议用 GSC 核对。
+- 怎么做：周报与监控以 GSC 点击、展示、CTR、平均排名为准。仍用第三方追踪 31–100 名的，抽查与人工结果是否一致，并确认 31 名以后是不是旧数据。不要把「供应商说恢复 100 名」当成数据准确，也不要把撤诉理解成登录墙已取消。
+- 来源：SER（Barry Schwartz），https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html ；Semrush，https://www.semrush.com/blog/poisoned-serps/ ；SEO Südwest，https://www.seo-suedwest.de/11085-searchapi-und-dataforseo-melden-umgehung-der-google-begrenzung-auf-30-ergebnisse.html
+- 首次收录：2026-12-25；最后更新：2026-12-25
+
+### Publisher Center 文档更新与 YouTube Shopping 商家准入标准
+- 结论：Google 修订 Publisher Center 帮助文档，细化定价方案与访问限制、付费墙/读者赞助变现及 CTA 按钮配置规范。同期 Google 发布 YouTube Shopping 联盟计划商家准入标准：商家入驻需具备状态良好的 Merchant Center 账号、技术就绪度与本地创作者生态价值。
+- 证据：SER 报道 Publisher Center 文档更新；Google Merchant Center 帮助页与 Glenn Gabe 转发 YouTube Shopping 准入标准。
+- 怎么做：采用付费墙或订阅制的新闻/内容出海站立即核对文档差异与结构化数据标记，避免影响新闻收录与展示。海外 Shopify 与 DTC 电商站优先排查 GMC 账号合规度与商品 Feed 完整性。
+- 来源：SER，https://www.seroundtable.com/google-publisher-center-updates-42847.html ；Google Merchant Center，https://support.google.com/merchants/answer/13773425 ；@glenngabe，https://x.com/glenngabe/status/2137901923911008491
+- 首次收录：2026-12-30；最后更新：2026-12-30
 
 ### Google 上线 Search Ranking Hub：说明预告规则，并在 Search Console 提交排名反馈
 - 结论：Google 于 2026 年 11 月 24 日在 Search Central 上线了 Search Ranking Hub，把排名原则、何时预告更新、状态面板和反馈入口收在同一处。对站长最直接的变化有三件：一是写明何种更新会提前通知，以及英国 CMA 公平排名要求下的额外通知；二是已验证站长可以在 Search Console 里对状态面板上的显著排名变化或可执行政策更新提交反馈，并用话题标签标明是哪一次更新；三是明确建议等更新在状态面板标记完成、并且至少再有一周推送后数据，再评估 Search Console 里的流量变化。同期文档还澄清：Google-Extended 的执行方式没有变，使用它不会让网站从搜索结果中消失，它也不是排名信号。
@@ -123,6 +153,13 @@
 - 首次收录：2026-11-03；最后更新：2026-11-03
 
 ## 抓取与索引
+
+### Google 提示托管在 GitHub 域名的站点更易触发谨慎索引
+- 结论：John Mueller 在 Reddit 明确表示 `github` 域名下存在大量可疑/低质内容，Google 会对其采取更谨慎的索引策略，甚至可能不读取或忽略 Sitemap。这是针对共享托管域名的索引谨慎，不是对 GitHub 代码仓库本身的全面除名。
+- 证据：SER 报道 Mueller 的 Reddit 回复；12-30 日报将 SER、@rustybrick 与 @seroundtable 合并为同一事件。
+- 怎么做：独立站、SaaS 文档站与 pSEO 项目绑定自有独立域名，勿将核心业务页长期托管在 `github.io` 等共享子域。已上线的文档或演示页，把规范域名、Sitemap 和品牌落地页迁到自有域后再提交索引。
+- 来源：SER（Barry Schwartz），https://www.seroundtable.com/google-weird-questionable-github-42871.html
+- 首次收录：2026-12-30；最后更新：2026-12-30
 
 ### Google 补登一批既有但此前未公开的爬虫和用户触发抓取器，并修正 APIs-Google 的 UA
 - 结论：Google 把一批本来就存在、但此前未写入公开名单的爬虫和用户触发抓取器补进了官方文档，并说明它们不是新客户端，只是因为已经大量出现在服务器日志、且 Google 收到不少问询才补登。同时，APIs-Google 被从特殊情况爬虫挪到用户触发抓取器，官方 UA 字符串在 APIs-Google 后补上了原先缺失的分号；如果代码写死了旧值，需要改成新字符串。用户触发抓取器（包括 APIs-Google 的 webhook 推送）使用相应 IP 段，并且忽略 robots.txt。
@@ -253,7 +290,9 @@
 - 证据：Cyrus Shepard 用 Ahrefs 分析 535 个「Google 流量健康」（多数至少约 1 万估计月访）的站点，取出各站最能获链的页面约 4000 个 URL，重点看多年、从大量独立站点持续获得、且不像被操控的链接。顶级获链页的「每个 URL 链接域名中位数」为：数据追踪 1491，工具和计算器 1466，词表/参考 991，新闻/报道/访谈 724，本地服务和交易 691，评测/排名/对比 599，目录/合集 459，可下载资产 204，商品/类目页 91，教程/食谱/解释 83，普通文章/指南 28。完整数据集以 Google 表格公开。这些中位数来自已经最能获链的页面，不是全站平均值。
 - 怎么做：盘点现有页面里有没有可定期更新的数据、工具、词表或对比基准；有的就补方法说明、更新日期和证据。新选题优先做自己能持续测量、别人很难复制的资产。内容至少要能被搜到；必要时先人工做前几个链接带动后续自然引用。不要把中位数直接当成「做了工具就会有 1400 个外链」。
 - 来源：Zyppy Signal（Cyrus Shepard），2026-11-18，https://signal.zyppy.com/p/seo-backlinks ；@CyrusShepard，https://x.com/CyrusShepard/status/2123096552009015643 ；引用链接：https://ahrefs.com/ 、https://docs.google.com/spreadsheets/d/1hERKvvGnTv_Hutnsvyu5_Jxpz2xIxiZENIEiQAV4-hc/edit?usp=sharing
-- 首次收录：2026-11-19；最后更新：2026-11-19
+- 补充（2026-12-30）：John Mueller 进一步建议免费工具「少而精、难复制」，反对堆砌大量无状态简易计算器。详见「Google 建议免费工具少而精、难复制」。
+- 来源补充（2026-12-30）：SEO Südwest，https://www.seo-suedwest.de/11096-google-empfiehlt-das-bauen-von-tools-allerdings-sollten-sie-schwer-zu-kopieren-sein.html ；SER，https://www.seroundtable.com/tools-affiliate-content-problem-42856.html
+- 首次收录：2026-11-19；最后更新：2026-12-30
 
 
 ### 随机垃圾外链直接忽略，链接报告只是抽样
@@ -262,6 +301,43 @@
 - 怎么做：不要拿 GSC 链接报告当完整外链清单，也不要因第三方工具报垃圾外链就 disavow；只有自己买过链接、做过链接交换或收到人工处理通知时才清理。
 - 来源：SER，2026-10-29，https://www.seroundtable.com/google-search-console-does-not-show-all-links-42407.html ；@rustybrick，https://x.com/rustybrick/status/2115773464275472622 ；引用链接：https://www.reddit.com/r/TechSEO/comments/1xgu00v/getting_spam_backlinks_every_day_semrush_shows/
 - 首次收录：2026-10-29；最后更新：2026-10-29
+
+## 外链、Digital PR 与站外信号
+
+### BuzzStream 1,270 万封 Digital PR 邮件基准（平均回复率 0.74%）
+- 结论：BuzzStream 统计 124 个团队 2025-12 至 2026-11 共 1,270 万封 Digital PR 邮件，平均回复率仅 0.74%，平均打开率 20.0%、点击率 1.7%；前 25% 团队回复率 1.42%；加密与投资类打开率 20.2%、回复率 0.83%、点击率 3.8%。Digital PR 外联回复率很低，精准名单和原创数据比群发更重要。
+- 证据：BuzzStream 公开基准研究，样本为 124 个团队、1,270 万封邮件。
+- 怎么做：按行业基准评估外联，优先小而精准的名单，标题直接给出数据；同时追踪未回复但实际发布的报道。不要用打开率单独考核外联团队。
+- 来源：BuzzStream，https://www.buzzstream.com/blog/digital-pr-email-benchmarks/
+- 首次收录：2026-12-27；最后更新：2026-12-27
+
+### 记者邮箱规律猜测 45.5% 错误率
+- 结论：BuzzStream 核查 159,027 名记者后发现，按常见规律猜测记者邮箱，45.5% 会猜错；37% 使用的邮箱域名与媒体网站域名不同；猜母公司域名只有 8% 正确。
+- 证据：BuzzStream 对 159,027 名记者邮箱的核查。
+- 怎么做：发送前逐个验证邮箱，减少退信，保护发件域名信誉。不要默认「名.姓@媒体域名」一定正确。
+- 来源：BuzzStream，https://www.buzzstream.com/blog/guessing-journalist-emails/
+- 首次收录：2026-12-27；最后更新：2026-12-27
+
+### 页面级 51+ 外链与 AIO 引用相关（Page One Power）
+- 结论：Page One Power 分析 98 个 SEO 问题下的 811 次 AI Overviews 引用：前 10 名页面若有 51+ 引用域，约 70% 被引用；≤10 个引用域的约 27%。这是相关性数据，不是因果排名公式。页面级外链比单纯域名权重更值得看。
+- 证据：Page One Power / Linkarati 研究页，样本为 98 个问题、811 次 AIO 引用。
+- 怎么做：把核心外链直接指向最重要的产品页和内容页，而不只指向首页。评估外链时看具体落地页的引用域数量与页面相关性，不要只看域名 DR。
+- 来源：Page One Power，https://www.pageonepower.com/linkarati/its-the-page-not-the-domain-pages-with-51-links-got-cited-2.5x-more-in-googles-ai-overviews-study
+- 首次收录：2026-12-27；最后更新：2026-12-27
+
+### Semrush 100 万非品牌词实证：高传播原创研究可绕过单站 robots.txt 进入 LLM 训练语料
+- 结论：Semrush 基于 100 万非品牌词的实证指出，高传播 Digital PR 原创研究可突破单站 `robots.txt` 封锁进入 LLM 训练语料。关闭联网搜索时 ChatGPT 仍有约 26% 回答提及品牌（联网为 39%）。Semrush 自身一篇获 10,000+ 外链、近 3,000 引用域的研究，即便部分头部媒体屏蔽爬虫，仍通过二次引用扩散进入 ChatGPT 与 Claude 训练语料。
+- 证据：Semrush Blog 研究页；样本口径为 100 万非品牌词。纯 AI 搜索引用策略仍归 GEO，本条只记录其对品牌实体、外链与训练语料扩散的站外含义。
+- 怎么做：出海品牌与 SaaS 站把 Digital PR 预算从「单条买链」转向产出可被全行业反复引用的独家数据报告，同步放大外链权重与品牌实体共现。单站屏蔽爬虫并不能阻止高传播研究被二次引用带走。
+- 来源：Semrush Blog，https://www.semrush.com/blog/get-your-brand-into-llm-training-data/
+- 首次收录：2026-12-29；最后更新：2026-12-29
+
+### Google 建议免费工具少而精、难复制
+- 结论：John Mueller 在 Reddit 指出，自建实用小工具是跳出联盟内容困局并自然赢得推荐与外链的有效方式，但反对堆砌大量无状态简易计算器（AI 已可替代），建议打造少数具备独特视角或专有数据、难以抄袭的精品工具。这与既有「能持续获链的内容是数据追踪和工具」方向一致，并补充了「少而精、难复制」的官方边界。
+- 证据：SEO Südwest 转述 Mueller 的 Reddit 回复；SER 同期报道 Mueller 谈联盟内容困境与实用工具，https://www.seroundtable.com/tools-affiliate-content-problem-42856.html
+- 怎么做：工具站与 SaaS 站砍掉同质化小工具，集中打磨结合专有数据集的高壁垒免费工具页。联盟评测与垂直内容站优先在核心商业词上嵌入免费计算器、选型器或检测工具页，但不要批量铺无状态简易计算器。
+- 来源：SEO Südwest，https://www.seo-suedwest.de/11096-google-empfiehlt-das-bauen-von-tools-allerdings-sollten-sie-schwer-zu-kopieren-sein.html ；SER，https://www.seroundtable.com/tools-affiliate-content-problem-42856.html
+- 首次收录：2026-12-30；最后更新：2026-12-30
 
 ## 本地 SEO
 
@@ -327,6 +403,13 @@
 - 来源：Edward Sturm 播客 E1214（嘉宾 Matt Hammerton），2026-10-31，https://www.youtube.com/watch?v=ir4MufdM3uk ；@gaganghotra_ 推荐，2026-11-02，https://x.com/gaganghotra_/status/2117067833972789731 ；Wevlopers 转述，https://www.wevlopers.com/2026/11/google-maps-just-shrunk-your-ranking.html ；引用链接：无
 - 首次收录：2026-11-02；最后更新：2026-11-02
 
+### 圣诞期间 GBP 大规模集中封禁（SER 报道 12-23 单日 +350%，Systemic Digital 3,091 个中 1,431 个被封）
+- 结论：12-23 起至圣诞假期，Google 商家资料（GBP）出现大规模集中封禁。SER 汇总官方 GBP 论坛暴增数百条封禁申诉；机构 Nick Meagher 监测称 12-23 封禁量单日激增 350%+；代理商 Systemic Digital 披露其托管的 3,091 个 GBP 中有 1,431 个（46.3%）在 12-24 当日被批量封停，多在 4 分钟窗口内触发同类泛化违规通知，疑似自动化风控误杀。12-27 多名海外本地 SEO 从业者交叉印证批量停权，且恰逢圣诞周末官方支持休假，申诉难以及时处理。
+- 证据：SER 报道；Systemic Digital 样本 3,091 / 1,431；@gaganghotra_ 12-27、12-28 一线汇总。这是大面积一线案例加媒体汇总，Google 尚未发布对应官方事故说明。
+- 怎么做：立即巡检名下全部 GBP 状态，备齐营业执照、账单、门头实拍再申诉。异常期内切勿批量修改商家名、地址或类目；假期不要改动常规营业时间，改用「节假日营业时间」字段。
+- 来源：SER，https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html ；@gaganghotra_，https://x.com/gaganghotra_/status/2136859562267557951 、https://x.com/gaganghotra_/status/2137283235956850806
+- 首次收录：2026-12-27；最后更新：2026-12-28
+
 ## 内容与 E-E-A-T
 
 ### Facebook Answers 约 600 万 AI 页进索引：先监控勿仿造
@@ -360,6 +443,13 @@
 - 来源：Think with Google / Brendon Kraham，文章标注 2026 年 10 月，官方推广 2026-11-19，https://business.google.com/us/think/search-and-video/brand-authority-generative-ai-search/ ；@ThinkwithGoogle，https://x.com/ThinkwithGoogle/status/2123544600493117595 ；@lilyraynyc，2026-11-20，https://x.com/lilyraynyc/status/2123643862233313322 ；引用链接：https://goo.gle/4jqUEN5 ；脚注为 Ipsos Global Consumer Journeys（Google 委托，2025 年 12 月），未见单独公开报告链接
 - 首次收录：2026-11-20；最后更新：2026-11-20
 
+### Google 人工处罚「重大垃圾问题（Major spam problems）」升温
+- 结论：Marie Haynes 更新手动处罚恢复指南，指出近期人工处罚增多，原「Pure spam」已改为「Major spam problems」，通常涉及多项垃圾政策违规，并重点覆盖规模化内容滥用与非自然外链。12-28 她另指出，收到重大 Spam Manual Action 的站点极少仅触犯单一规则，最常见的是「规模化内容滥用」叠加其他垃圾政策违规，局部删改极难通过复审。12-30 社区披露日均 1,500 点击站点因短期采集 100 篇外站页面触发整站流量归零，属一线案例，需与手动操作报告交叉核对。
+- 证据：Marie Haynes 手动处罚指南；@Marie_Haynes 12-28 帖；@xaiwind 12-30 转述采集站归零案例；12-29 Edward Sturm 亦曝光精耕站点几天内抓取搬运他站 100 页即触发打击。
+- 怎么做：内容站与 pSEO 立即停用直接抓取或低质批量生成页，核查 GSC 手动操作面板并保留完整整改记录。若遇手动惩罚，按 Google 垃圾政策全清单整站排查（薄内容、异常外链、误导跳转等）后再提交重审，不要只删几页应付。
+- 来源：Marie Haynes，https://www.mariehaynes.com/manual-actions-guide/ ；@Marie_Haynes，https://x.com/Marie_Haynes/status/2137191576300400652 ；@xaiwind，https://x.com/xaiwind/status/2138032316748333209 ；@edwardeachday，https://x.com/edwardeachday/status/2137700041598873962
+- 首次收录：2026-12-28；最后更新：2026-12-30
+
 ## 多语言与国际 SEO
 
 ### 大规模机器翻译页面会被降权（Reddit 案例）
@@ -370,6 +460,13 @@
 - 首次收录：2026-10-31；最后更新：2026-10-31
 
 ## 电商与购物结果
+
+### Google Shopping 改用 LLM 按购买场景聚类查询
+- 结论：Google 披露基于 LLM 的购物查询主题发现算法：传统向量嵌入只捕捉「用了什么词（what）」而损失「为什么搜（why）」的细粒度上下文，改用 LLM 直接归类自然语言购物查询并发现新兴主题。12-30 法语媒体进一步报道 Google Research 说明 Shopping 已用 LLM 按「婚礼穿搭」「恢复运动」等购买场景而非单一商品词聚类搜索需求并驱动 AI Insights。
+- 证据：Search Engine Journal 报道 Google 购物查询主题发现研究；Abondance 转述 Google Research 的 Shopping 场景聚类说明。
+- 怎么做：跨境电商与导购站把分类页与专题从「堆砌近义词」转向按具体使用场景、痛点与决策原因组织内容。海外电商站分类页与导购专题从纯 SKU 属性词升级为「场景/需求型」专题集群。
+- 来源：Search Engine Journal，https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/ ；Abondance，https://www.abondance.com/20261229-3219646-google-shopping-llm-regroupement-requetes.html
+- 首次收录：2026-12-29；最后更新：2026-12-30
 
 ### 按地理区域复制库存页不如在单页展示分区库存
 - 结论：覆盖多城市的市场平台或电商，不要为「每个商品 × 每个地区」各做一张库存着陆页。更稳妥的做法是保留单一产品页，在页内用共享库存区和各地点细节展示有货情况。大量地理页共享相同主内容，有门口页和索引管理风险。
@@ -425,6 +522,13 @@
 
 ## 工具与工作流
 
+### 非官方 GSC MCP（searchconsole.googleapis.com/mcp）经 John Mueller 12-24 确认非官方且将下线，长期集成应使用官方 Search Console API
+- 结论：`searchconsole.googleapis.com/mcp` 可让 AI 助手读取点击、展示、CTR、排名及生成式 AI 数据，但不含网址检查和站点地图。2026-12-24 John Mueller 确认它不是官方 MCP，并且会被下线；长期集成应使用官方 Search Console API。12-25 实测其文档页已下线，端点暂仍返回数据（仅剩 `sites_list` 与 `query` 两个只读工具）。12-24 信源清单当时仍把它标为「尚未正式宣布、待观察」，该口径已被 12-24 官方人员确认覆盖。
+- 证据：SER 报道 MCP 将被下线；Mueller 12-24 表态；12-26 日报记录文档页下线与端点残留。社区随后出现开源替代如 Suganthans-GSC-MCP，那是第三方方案，不是 Google 官方服务。
+- 怎么做：生产报表一律切回官方 Search Console API（含 12-09 起的生成式 AI 范围）。此前测试过的账号主动撤销已授予的 OAuth 权限。不要把临时可用当成官方发布，也不要把社区开源 MCP 写成 Google 官方接口。
+- 来源：SER，https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html ；早期报道，https://www.seroundtable.com/google-search-console-mcp-42834.html ；@gaganghotra_，https://x.com/gaganghotra_/status/2136551269099876385 ；@isocialwebseo，https://x.com/isocialwebseo/status/2136427474548330779
+- 首次收录：2026-12-25；最后更新：2026-12-26
+
 ### Ahrefs DR4：子域名独立评分，12 月 1 日切换前先预览
 - 结论：Ahrefs 新一代 Domain Rating（DR4）计划 2026 年 12 月 1 日上线：子域名独立计分；影响 DR 的域名池约减半至约 1.32 亿；官方测试称与 Google 排名相关性较现行模型强约 2.5 倍。同期上线 Traffic Analytics。这是工具指标变更，不是 Google 算法更新。
 - 证据：Ahrefs 产品博客与预览说明；创始人相关账号公开预览数据；哥飞等中文解读。
@@ -440,6 +544,20 @@
 - 首次收录：2026-11-01；最后更新：2026-11-01
 
 ## 数据与研究
+
+### LinkedIn 多目录在 11–12 月核心更新后流量重挫，西语 20 品牌实测首页仅剩 3 家
+- 结论：Sistrix、Ahrefs 与 Semrush 三方数据显示，LinkedIn 的 `/company/`、`/posts/`、`/pulse/` 目录在 11–12 月核心更新及后续波动中持续下跌，原 AI 混合问答区 `/advice/` 重定向至 `/top-content/` 后可见度极低，`/company/` 在 AIO 中大面积消失。SISTRIX 德国口径此前已记录 12 月核心更新中 LinkedIn −20%。补充（2026-12-30）：西语团队逐一核查 20 个知名品牌，10 月全部排在首页的 LinkedIn 企业页如今仅剩 3 家（Bankinter、Seur、Sanitas 跌出首页，仅 Inditex 等留存）。
+- 证据：Glenn Gabe 帖与 SER 报道，引用 Sistrix、Ahrefs、Semrush；西语 20 品牌 SERP 实测来自 @isocialwebseo。西语样本是 20 个品牌首页核查，不是全球全量。
+- 怎么做：依赖 LinkedIn 公司页或 Pulse 做品牌词/寄生排名的 B2B 与 SaaS 站，尽快把核心转化承接页收回自有官网。B2B 与出海品牌不要把公司核心介绍只放在 LinkedIn，要在自有官网建设高权重品牌/实体落地页。
+- 来源：@glenngabe，https://x.com/glenngabe/status/2137640894413344777 ；SER，https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html ；SISTRIX，https://www.sistrix.de/news/google-core-update-dezember-2026/ ；@isocialwebseo，https://x.com/isocialwebseo/status/2137820971306266688
+- 首次收录：2026-12-29；最后更新：2026-12-30
+
+### Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询
+- 结论：自 2026-12-25 起，Google 在 AI Overviews 与 AI Mode 的「Ask Anything」追问框广泛推送输入联想建议（Autocomplete），会进一步拉长用户站内多轮对话并分流浅层信息点击。12-27 一线已观察到 AI Overviews 出现建议自动补全文本测试，12-29 SER 与 r/SEO 确认广泛推送。补充（2026-12-30）：多位分析师监测到 AIO 内部出现语气酷似正文回答的赞助商广告（开启个性化时更频繁），进一步模糊自然答案与付费边界。Shopping 侧 Google 改用 LLM 按购买场景聚类查询，详见「电商与购物结果」。
+- 证据：SER 报道 AIO / AI Mode 自动补全；r/SEO 帖；@Marie_Haynes 与 @lilyraynyc 12-27 测试观察；@glenngabe、@rustybrick 12-30 记录 AIO 类正文广告；@RossHudgens 建议核心品牌词做防御投放。AIO 内广告目前主要是一线监测，Google 未把它写成自然排名规则变化。
+- 怎么做：信息型内容站补齐「二阶/三阶追问词」（对比表、实测参数、计算器）以承接深度点击。高商业意图词同步监控 AIO 内竞品广告拦截，并对核心品牌词做好防御投放。做展示和点击解读时，把界面分流、广告插入和核心更新涨跌分开看。
+- 来源：SER，https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html ；r/SEO，https://www.reddit.com/r/SEO/comments/1yvtr5o/google_adds_autocomplete_to_ai_overviews_ai_mode/ ；@Marie_Haynes，https://x.com/Marie_Haynes/status/2136930363993981050 ；@lilyraynyc，https://x.com/lilyraynyc/status/2136636850957885910 ；@glenngabe，https://x.com/glenngabe/status/2137895817247597026 ；@rustybrick，https://x.com/rustybrick/status/2137967979757252803 ；@RossHudgens，https://x.com/RossHudgens/status/2137941840787632550
+- 首次收录：2026-12-29；最后更新：2026-12-30
 
 ### Discover 里同一实体的兴趣分数因读者而异，高分在离开信息流后下降更快
 - 结论：Google Discover 给一张卡片上的 Knowledge Graph 实体打 0 到 1 的兴趣分数，而且对每个读者单独计算。同一篇文章在同一天被两个读者看到时，同一实体的分数在大多数情况下不同；高分在该实体离开信息流较久之后，下降得更明显。「查看更少」之后，相关实体可能很快掉到 0。不要用某一个账号里看到的分数，推断这张卡片对所有读者的权重。
@@ -553,7 +671,9 @@
 - 来源补充（2026-11-21）：SEL（Dan Lauer），2026-11-20，https://searchengineland.com/poisoned-google-serps-explained-502461 ；Nozzle（Derek Perkins），https://nozzle.io/blog/google-killing-incognito-searches/ ；@aleyda https://x.com/aleyda/status/2123797189008707737 ；@Derek_Perkins https://x.com/Derek_Perkins/status/2123777724204433746 ；@glenngabe https://x.com/glenngabe/status/2123774779798732946
 - 补充（2026-11-23）：Search Engine Journal（Matt G. Southern）再次整理了 11 月 18 日的采集缺口，并补充两点：桌面端几乎不受影响，因此那天的异常应优先核移动端采集；采集恢复后，登录墙并未消失，在提供该数据的那一家仍出现在略低于 1% 的页面加载中。作者建议，把 11 月 18 日的掉排名算进核心更新之前，先确认自己的排名工具当天是否拿到了正常结果，尤其先看移动端；并再次强调用 Search Console、等更新结束后再至少观察一整周再对比。文章也写明，Nozzle 的数字只代表它经五家数据商收到的量，不能证明其他工具也出现同样缺口。
 - 来源补充（2026-11-23）：SEJ（Matt G. Southern），2026-11-23，https://www.searchenginejournal.com/check-your-nov-18-rank-data-before-blaming-the-core-update/598449/
-- 首次收录：2026-11-03；最后更新：2026-11-23
+- 补充（2026-12-25）：Google 已于 12-17 自愿撤回对 SerpApi 的诉讼（无偏见撤诉，不妨碍再诉），但桌面未登录结果第 4 页起登录墙仍在。第三方只能稳定拿到前 30 名；供应商声称恢复 100 名不等于数据准确。详见「Google 自愿撤回对 SerpApi 的诉讼」。怎么做上维持：排名监控主数据切回 GSC。
+- 来源补充（2026-12-25）：SER，https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html ；Semrush，https://www.semrush.com/blog/poisoned-serps/
+- 首次收录：2026-11-03；最后更新：2026-12-25
 
 ### Search Console 点击暴增可能是自动化点击：按排名大于 10、页面或国家过滤后再报数
 - 结论：2026 年 10 月 31 日到 11 月 2 日，部分网站的 Search Console 点击数出现垂直尖峰而展示基本不变，大部分网站不受影响。拆数据看，点击集中在排名第 11 到 55 位的页面，点击率 45% 到 100%，常是 1 次展示 1 次点击，还有同一问题的几十个改写变体，像是爬虫、刷点击率机器人或 AI 智能体在点结果，Google 的机器人点击过滤没拦住。Google 暂未说明，SER 认为可能是 bug；有网站在 API 里看得到尖峰，网页界面里看不到。补充（2026-11-05）：Joy Hawkins、Glenn Gabe 和 SER 更新称，部分受影响站点在次日或 11 月 4 日尖峰已回落，Barry Schwartz 写明仍未收到 Google 回复。补充（2026-11-13）：Google 11 月 12 日只公布了生成式 AI 报告 11 月 9–11 日展示少记的日志错误，Glenn Gabe 指出说明里没有提到网页搜索报告的点击暴增，这次尖峰仍无官方解释。
@@ -582,3 +702,20 @@
 - 怎么做：已经在用 Search Analytics API 或批量导出的，对照文档把品牌/非品牌、多国家、多设备和网页多模态加进现有查询，避免再靠关键词正则或多次请求拼接。先在 Search Console 界面确认该 property 是否具备品牌查询筛选，再改 API；不具备时响应不会包含这类行。生成式 AI 展示数据目前仍只能看界面报告，并记住 11 月 9–11 日展示少记是日志错误（见同主题下「GSC 生成式 AI 效果报告」条目）。这不是排名算法变化。
 - 来源：Google Search Central，2026-11-16，https://developers.google.com/search/blog/2026/11/search-analytics-api-update ；@Marie_Haynes，2026-11-16，https://x.com/Marie_Haynes/status/2122350667268317254 ；SER（Barry Schwartz），2026-11-16，https://www.seroundtable.com/google-search-analytics-api-addition-42544.html ；Search Engine Land，https://searchengineland.com/google-search-analytics-api-gains-new-filters-and-reporting-502173 ；引用链接：https://developers.google.com/webmaster-tools/v1/searchanalytics/query 、https://developers.google.com/search/blog/2025/11/search-console-branded-filter 、https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc 、https://support.google.com/webmasters/answer/12917675
 - 首次收录：2026-11-17；最后更新：2026-11-17
+
+## 域名与合规风险
+
+### Sedo 2027-01-01 起停止中国/印度/澳大利亚等国卖家出售权限（仍可买/经纪/停放）
+- 结论：因支付服务商限制，域名平台 Sedo 自 2027-01-01 起仅保留 35 个国家/地区卖家资格，中国、印度、澳大利亚、阿联酋等被移出出售权限；这些地区仍可买、经纪、停放。12 月 31 日前未成交的议价将自动取消。
+- 证据：Domain Name Wire 2026-12-29 报道，12-30 日报与 @DomainNameWire 原文核验合并。
+- 怎么做：国内出海 SEO 团队及老域名投资者在 12 月 31 日前收尾 Sedo 在途交易，并提前迁移挂售至 Afternic、Atom 或 Spaceship。不要用虚假主体信息规避 KYC。
+- 来源：Domain Name Wire，https://domainnamewire.com/2026/12/29/sedo-cuts-off-domain-sellers-in-china-india-australia-and-more/
+- 首次收录：2026-12-30；最后更新：2026-12-30
+
+### ICANN 向注册商 Gname 发出违约通知
+- 结论：ICANN 因滥用投诉处理不当，向管理近 500 万个 `.com` 域名的注册商 Gname 发出正式违约通知（Breach Notice）。这是注册商合规事件，不是 Google 排名更新。
+- 证据：Domain Name Wire 2026-12-29 报道，12-30 日报与原文核验。
+- 怎么做：在 Gname 持有主力品牌或老域名资产的团队密切跟踪整改进展，核心域名做好跨注册商分散备份与转移码预案，防范合规冻结风险。
+- 来源：Domain Name Wire，https://domainnamewire.com/2026/12/29/breach-notice-gname/
+- 首次收录：2026-12-30；最后更新：2026-12-30
+
