@@ -38,6 +38,7 @@
 | T-001 | 价格、库存、规格必须出现在页面可见正文中，不能只放在 JSON-LD 或靠 JS 渲染 | 待验证（单一小样本测试，仅 ChatGPT） | r/SEO 2026-12-17 https://www.reddit.com/r/SEO/comments/1yn71jn/i_asked_chatgpt_for_the_price_on_6_madeup_product/ | 详见下方 T-001 条目 |
 | T-002 | 用真实 AI Agent 端到端实测独立站转化路径（找品→询盘/加购→下单），排查表单蜜罐静默丢单与跨页信息冲突 | 待验证（单站实测 + Clarity 已上线模拟工具） | SEJ / Duane Forrester 2026-12-24 https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/ | 详见下方 T-002 条目 |
 | T-003 | ChatGPT Search 可见度抽检统一使用「非个性化临时对话（Unpersonalized Temporary Chat）」关闭 Memory、自定义指令与插件干扰 | 待验证（官方帮助页确认机制） | SEJ / OpenAI 2026-12-25 https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/ | 详见下方 T-003 条目 |
+| T-004 | AI 流量归因防串流与 Web Bot Auth 签名代理放行 | 已落地待验证 | 2026-12-31 |
 
 ## 3. 第三方共识信源布局
 > 目标：在 AI 高频引用的站外信源（Reddit、测评媒体、评测平台、YouTube 等）建立一致的品牌共识。
@@ -226,6 +227,18 @@
 - 验证指标：GTIN/料号站内搜索命中率（目标 100%）/ AI Agent 加购后结账完成率 / 单次结账耗时
 - 结果记录：
 - 更新记录：2026-12-30 每日快讯新增。
+
+### [T-004] AI 流量归因防串流与 Web Bot Auth 签名代理放行
+- 触发信号：2026-12-30 David Konitzny 与 Glenn Gabe 实测发现 Google 英国 AI 参数 `googsrc=ai-uk` 已出现在 3.8% 的英国 ChatGPT 带引用对话中；同日 Grok Bot Merchant Center 上线，明确使用 Web Bot Auth（`Signature-Agent`）签名放行，且 OpenAI ChatGPT Business Hub 限制认领后每 60 天仅可改名一次。
+- 适用场景：有英/欧/美多市场 AI 流量归因需求的跨境独立站，以及接入多平台 AI 购物商户入口的 DTC 站点。
+- 核心原理：ChatGPT 等引擎在抓取或引用链路中可能保留上游带 `googsrc=ai-*` 的 URL 参数，导致单靠查询参数归因失真；同时新一代 AI 购物代理正转向 Web Bot Auth 密码学签名识别，传统 UA/IP 规则易误杀真实买单 Agent。
+- 操作步骤：
+  1. 审计 GA4 与服务端访问日志的 AI 渠道归因规则，将 `googsrc=ai-*` 与 `Referer`（如 `chatgpt.com` vs `google.*`）及落地页参数做交叉校验，拆分误归因流量；
+  2. 在 Cloudflare / CDN Bot Management 中启用 Web Bot Auth（`Signature-Agent`）签名校验并放行 Grok Bot 等已签名购物代理；
+  3. 认领 ChatGPT Business Hub（提交前与官网/GMC 锁定最终品牌名，避免 60 天改名锁定期）与 Grok Bot Merchant Center（`grok.com/bot-shopping-partner`），同步最新商品目录。
+- 验证指标：跨引擎 AI 流量归因误差率 / CDN 对已签名购物 Agent 的误拦率（目标 0%）/ 各 AI 商户中心目录同步通过率
+- 结果记录：
+- 更新记录：2026-12-31 每日快讯新增。
 
 ## 待验证假设池
 | 编号 | 假设 | 验证方法 | 状态 |
