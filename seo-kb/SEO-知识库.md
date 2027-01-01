@@ -3,13 +3,13 @@
 只收价值为「高」的内容，按主题组织。每条写结论、证据、怎么做、来源，以及首次收录和最后更新日期。新内容先和已有条目比对，相同的补来源，有冲突的写明分歧，过时的标「已过时」。
 
 ## 最近更新（最近 7 天）
-- 2026-12-30 新增：[Google 提示托管在 GitHub 域名的站点更易触发谨慎索引](#google-提示托管在-github-域名的站点更易触发谨慎索引)、[Publisher Center 文档更新与 YouTube Shopping 商家准入标准](#publisher-center-文档更新与-youtube-shopping-商家准入标准)、[Google 建议免费工具少而精、难复制](#google-建议免费工具少而精难复制)、[Sedo 2027-01-01 起停止中国/印度/澳大利亚等国卖家出售权限](#sedo-2027-01-01-起停止中国印度澳大利亚等国卖家出售权限仍可买经纪停放)、[ICANN 向注册商 Gname 发出违约通知](#icann-向注册商-gname-发出违约通知)；更新：[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)（补西语 20 品牌实测首页仅剩 3 家）、[Google 人工处罚「重大垃圾问题（Major spam problems）」升温](#google-人工处罚重大垃圾问题major-spam-problems升温)、[Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询](#google-ai-overviews-与-ai-mode-追问框上线自动补全内嵌类正文描述型广告增多以及-google-shopping-改用-llm-按购买场景聚类查询)（补 AIO 类正文广告与 Shopping 场景聚类）、[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-12-30-尚未宣布开始)（截至 12-30 尚未宣布开始）
-- 2026-12-29 新增：[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-12-30-尚未宣布开始)、[Google 2026 年共确认 10 次官方算法更新](#google-2026-年共确认-10-次官方算法更新4-核心-5-垃圾-1-discover同比-150)、[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)、[Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询](#google-ai-overviews-与-ai-mode-追问框上线自动补全内嵌类正文描述型广告增多以及-google-shopping-改用-llm-按购买场景聚类查询)、[Semrush 100 万非品牌词实证：高传播原创研究可绕过单站 robots.txt 进入 LLM 训练语料](#semrush-100-万非品牌词实证高传播原创研究可绕过单站-robotstxt-进入-llm-训练语料)
-- 2026-12-28 新增：[圣诞期间 GBP 大规模集中封禁](#圣诞期间-gbp-大规模集中封禁ser-报道-12-23-单日-350systemic-digital-3091-个中-1431-个被封)、[Google 人工处罚「重大垃圾问题（Major spam problems）」升温](#google-人工处罚重大垃圾问题major-spam-problems升温)；更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（Duane Forrester：延迟官宣叠加垃圾更新，12-02 至 12-16 的流量归因需重算）
+- 2027-01-01 新增：[SE Ranking 法国 5,729 站：传统搜索点击下跌，AI 答案仅补回约三成](#se-ranking-法国-5729-站传统搜索点击下跌ai-答案仅补回约三成)、[汽配站索引从 352,000 页跌至 1 页](#汽配站索引从-352000-页跌至-1-页glenn-gabe-个案)、[Mueller：清理低质 AI 页时 noindex 与 404 都会退索引](#mueller清理低质-ai-页时-noindex-与-404-都会退索引)、[googsrc=ai-uk 会把部分 ChatGPT 访问算进 Google AI 渠道](#googsrcai-uk-会把部分-chatgpt-访问算进-google-ai-渠道)、[Joy Hawkins：美国区 AI Mode 本地付费结果与自然商家列表融合](#joy-hawkins美国区-ai-mode-本地付费结果与自然商家列表融合待观察)、[Semrush《AI Visibility Index 2026》对外链与品牌提及的专家观点](#semrushai-visibility-index-2026对外链与品牌提及的专家观点)；更新：[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-01-01-尚未宣布开始)（截至 2027-01-01 17:00 UTC+8 仍为预告、尚未开始）、[Sedo 2027-01-01 起停止中国/印度/澳大利亚等国卖家出售权限](#sedo-2027-01-01-起停止中国印度澳大利亚等国卖家出售权限仍可买经纪停放)（政策已生效）、[换域名不会改善站点整体质量](#换域名不会改善站点整体质量有质量问题先别迁站)（补 Mueller：一年后迁回旧域不违规但有风险）、[页面级 51+ 外链与 AIO 引用相关](#页面级-51-外链与-aio-引用相关page-one-power)（补 Seokratie 外链作用已很小的分歧）、[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)（补日本 Yahoo!知恵袋 / note.com 回落）
+- 2026-12-31 新增：[Mueller：清理低质 AI 页时 noindex 与 404 都会退索引](#mueller清理低质-ai-页时-noindex-与-404-都会退索引)、[googsrc=ai-uk 会把部分 ChatGPT 访问算进 Google AI 渠道](#googsrcai-uk-会把部分-chatgpt-访问算进-google-ai-渠道)、[Joy Hawkins：美国区 AI Mode 本地付费结果与自然商家列表融合](#joy-hawkins美国区-ai-mode-本地付费结果与自然商家列表融合待观察)
+- 2026-12-30 新增：[Google 提示托管在 GitHub 域名的站点更易触发谨慎索引](#google-提示托管在-github-域名的站点更易触发谨慎索引)、[Publisher Center 文档更新与 YouTube Shopping 商家准入标准](#publisher-center-文档更新与-youtube-shopping-商家准入标准)、[Google 建议免费工具少而精、难复制](#google-建议免费工具少而精难复制)、[Sedo 2027-01-01 起停止中国/印度/澳大利亚等国卖家出售权限](#sedo-2027-01-01-起停止中国印度澳大利亚等国卖家出售权限仍可买经纪停放)、[ICANN 向注册商 Gname 发出违约通知](#icann-向注册商-gname-发出违约通知)、[汽配站索引从 352,000 页跌至 1 页](#汽配站索引从-352000-页跌至-1-页glenn-gabe-个案)、[一年后迁回旧域名不违规但有长期波动风险](#一年后迁回旧域名不违规但有长期波动风险)；更新：[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)（补西语 20 品牌实测首页仅剩 3 家）、[Google 人工处罚「重大垃圾问题（Major spam problems）」升温](#google-人工处罚重大垃圾问题major-spam-problems升温)、[Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询](#google-ai-overviews-与-ai-mode-追问框上线自动补全内嵌类正文描述型广告增多以及-google-shopping-改用-llm-按购买场景聚类查询)（补 AIO 类正文广告与 Shopping 场景聚类）、[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-01-01-尚未宣布开始)（截至 12-30 尚未宣布开始）
+- 2026-12-29 新增：[2027 年 1 月核心更新预告](#2027-年-1-月核心更新预告12-16-预告聚焦内容评估时效性与较长复杂问题截至-01-01-尚未宣布开始)、[Google 2026 年共确认 10 次官方算法更新](#google-2026-年共确认-10-次官方算法更新4-核心-5-垃圾-1-discover同比-150)、[LinkedIn 多目录在 11–12 月核心更新后流量重挫](#linkedin-多目录在-1112-月核心更新后流量重挫西语-20-品牌实测首页仅剩-3-家)、[Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询](#google-ai-overviews-与-ai-mode-追问框上线自动补全内嵌类正文描述型广告增多以及-google-shopping-改用-llm-按购买场景聚类查询)、[Semrush 100 万非品牌词实证：高传播原创研究可绕过单站 robots.txt 进入 LLM 训练语料](#semrush-100-万非品牌词实证高传播原创研究可绕过单站-robotstxt-进入-llm-训练语料)、[图片搜索流量归零时 Mueller 建议先查整站质量](#图片搜索流量归零时-mueller-建议先查整站质量)、[欧盟 Shopping CSS 竞价轮播位](#欧盟-shopping-css-竞价轮播位google-中标时显示-google-with-participating-sites)、[Vibe-coded 站点常见客户端渲染导致爬虫读不到正文](#vibe-coded-站点常见客户端渲染导致爬虫读不到正文)
+- 2026-12-28 新增：[圣诞期间 GBP 大规模集中封禁](#圣诞期间-gbp-大规模集中封禁ser-报道-12-23-单日-350systemic-digital-3091-个中-1431-个被封)、[Google 人工处罚「重大垃圾问题（Major spam problems）」升温](#google-人工处罚重大垃圾问题major-spam-problems升温)、[SE Ranking 法国 5,729 站：传统搜索点击下跌，AI 答案仅补回约三成](#se-ranking-法国-5729-站传统搜索点击下跌ai-答案仅补回约三成)、[GSC 低排名却出现异常高 CTR，需排查 Bot 污染](#gsc-低排名却出现异常高-ctr需排查-bot-污染)；更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（Duane Forrester：延迟官宣叠加垃圾更新，12-02 至 12-16 的流量归因需重算）
 - 2026-12-27 新增：[页面级 51+ 外链与 AIO 引用相关（Page One Power）](#页面级-51-外链与-aio-引用相关page-one-power)、[BuzzStream 1,270 万封 Digital PR 邮件基准](#buzzstream-1270-万封-digital-pr-邮件基准平均回复率-074)、[记者邮箱规律猜测 45.5% 错误率](#记者邮箱规律猜测-455-错误率)；更新：[圣诞期间 GBP 大规模集中封禁](#圣诞期间-gbp-大规模集中封禁ser-报道-12-23-单日-350systemic-digital-3091-个中-1431-个被封)（12-27 一线交叉印证批量停权）
 - 2026-12-26 更新：[非官方 GSC MCP 经 John Mueller 12-24 确认非官方且将下线](#非官方-gsc-mcpsearchconsolegoogleapiscommcp经-john-mueller-12-24-确认非官方且将下线长期集成应使用官方-search-console-api)（12-25 文档页已下线，端点暂仍可调）、[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（收官满 7 天后 MozCast 12-25 仍为 102°）
-- 2026-12-25 新增：[Google 自愿撤回对 SerpApi 的诉讼](#google-自愿撤回对-serpapi-的诉讼12-17无偏见撤诉桌面未登录结果第-4-页起登录墙仍存在)、[非官方 GSC MCP 经 John Mueller 12-24 确认非官方且将下线](#非官方-gsc-mcpsearchconsolegoogleapiscommcp经-john-mueller-12-24-确认非官方且将下线长期集成应使用官方-search-console-api)；更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（12-02 开始、12-08～09 叠加垃圾更新、12-16 确认、12-18 完成）
-- 2026-12-24 更新：[2026 年 12 月核心更新](#2026-年-12-月核心更新12-月-2-日开始12-月-18-日完成期间叠加垃圾更新)（由「已预告，尚未开始」更正为已实际开始并完成）；[非官方 GSC MCP](#非官方-gsc-mcpsearchconsolegoogleapiscommcp经-john-mueller-12-24-确认非官方且将下线长期集成应使用官方-search-console-api)（Mueller 12-24 确认非官方且将下线）
 
 ## 目录
 1. [Google 官方动态与算法更新](#google-官方动态与算法更新)
@@ -64,14 +64,16 @@
 - 来源补充（2026-12-26）：MozCast，https://mozcast.com/ ；Algoroo，https://algoroo.com/ ；@tkashiwazaki2，https://x.com/tkashiwazaki2/status/2136580767899943414
 - 补充（2026-12-28）：前 Bing 站长工具负责人 Duane Forrester 指出，12 月核心更新实际始于 12-02，直到 12-16（结束前 2 天）才官宣且期间叠加垃圾更新，导致此前基于 12-02 至 12-16 的所有流量归因均需重算。怎么做：以 12-01 前为基线重新切片 12-02–12-18 叠加窗口，分别核查内容质量与垃圾政策触线。
 - 来源补充（2026-12-28）：@DuaneForrester，https://x.com/DuaneForrester/status/2137261547097559326 ；Google Search Status，https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
-- 首次收录：2026-11-25；最后更新：2026-12-28
+- 补充（2027-01-01）：周报记录 MozCast 12-25 至 12-31 连续处于 97°–108° 高位；本班复核 MozCast 显示 12-31 为 97°。这是第三方波动读数，且各追踪器年末走势有分歧，不能当成 12 月更新尚未结束，也不能当成 1 月更新已经开始。怎么做上补充：节后用完整自然周 GSC 对比 12-01 前基线，避开圣诞单日噪音。
+- 来源补充（2027-01-01）：MozCast，https://mozcast.com/ ；The King of Search，https://thekingofsearch.com/signals/volatility-trackers-show-split-search-conditions
+- 首次收录：2026-11-25；最后更新：2027-01-01
 
-### 2027 年 1 月核心更新预告（12-16 预告，聚焦内容评估、时效性与较长复杂问题，截至 12-30 尚未宣布开始）
-- 结论：Google 于 2026-12-16 在搜索状态面板预告 January 2027 core update。重点是改进内容评估，包括新鲜度（freshness），尤其针对更长、更复杂的问题；计划 2027 年 1 月发布。截至 2026-12-30，官方状态面板仍维持「已预告、预计 2027 年 1 月发布」，过去窗口无状态变更，尚未宣布开始。社区曾猜测该更新或已提前暗跑，但官方未确认，不能把猜测写成已启动。
-- 证据：状态面板事件页与 `incidents.json`；12-27、12-29、12-30 日报均核对面板：最新仍为 12-16 预告的 January 2027 core update 与 12-18 收官的 December 2026 core update。12-28 有站长反馈展示量断崖叠加 MozCast 高波动，属待观察，不是官方开始标记。
-- 怎么做：不要把 12-16 预告当成已经在推送。1 月更新前先建立 GSC 基线，盘点核心常青页的实际更新时间、数据日期和过时表述；只做真实更新，不改日期伪装新鲜度。更新进行中不做大规模改版、迁移或批量 noindex。12 月受损站点的整改效果需待 1 月更新后验证。
-- 来源：Google 搜索状态面板，2026-12-16，https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp ；Dashboard JSON，https://status.search.google.com/incidents.json ；社区猜测（待观察，非正式开始），https://x.com/gaganghotra_/status/2137238880911036538 、https://x.com/BryansBlog/status/2137240312078909463
-- 首次收录：2026-12-29；最后更新：2026-12-30
+### 2027 年 1 月核心更新预告（12-16 预告，聚焦内容评估、时效性与较长复杂问题，截至 01-01 尚未宣布开始）
+- 结论：Google 于 2026-12-16 在搜索状态面板预告 January 2027 core update。重点是改进内容评估，包括新鲜度（freshness），尤其针对更长、更复杂的问题；计划 2027 年 1 月发布。截至 2027-01-01 17:00 UTC+8，官方状态面板仍维持「已预告、预计 2027 年 1 月发布」，事件状态仍为 `SERVICE_INFORMATION`，`modified` 仍为 2026-12-16T22:51:06+00:00，尚未宣布开始。社区曾猜测该更新或已提前暗跑，但官方未确认，不能把猜测写成已启动。年末 MozCast 97°–108° 高波动也不是官方开始标记。
+- 证据：状态面板事件页与 `incidents.json`；12-27、12-29、12-30 日报及 2027-01-01 本班均核对面板：最新仍为 12-16 预告的 January 2027 core update 与 12-18 收官的 December 2026 core update。12-28 有站长反馈展示量断崖叠加 MozCast 高波动，属待观察，不是官方开始标记。本班再次抓取 `incidents.json`，January 2027 core update 仍只有 12-16 预告一条更新。
+- 怎么做：不要把 12-16 预告或年末高波动当成已经在推送。1 月更新前先建立 GSC 基线，盘点核心常青页的实际更新时间、数据日期和过时表述；只做真实更新，不改日期伪装新鲜度。更新进行中不做大规模改版、迁移或批量 noindex。12 月受损站点的整改效果需待 1 月更新后验证。不要因 97°–108° 读数仓促回滚。
+- 来源：Google 搜索状态面板，2026-12-16，https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp ；Dashboard JSON，https://status.search.google.com/incidents.json ；社区猜测（待观察，非正式开始），https://x.com/gaganghotra_/status/2137238880911036538 、https://x.com/BryansBlog/status/2137240312078909463 ；MozCast，https://mozcast.com/
+- 首次收录：2026-12-29；最后更新：2027-01-01
 
 ### Google 2026 年共确认 10 次官方算法更新（4 核心 + 5 垃圾 + 1 Discover，同比 +150%）
 - 结论：2026 年 Google 共确认 10 次官方算法更新：4 次核心更新、5 次垃圾更新与 1 次 Discover 核心更新。2025 年仅 4 次，同比 +150%。分歧：鈴木謙一 12-28 年终复盘统计为 9 次；12-29 以 Google Search Status、Search Engine Land 与 SER 交叉核对后，知识库采用 10 次口径，并保留 9 次说法作为分歧。
@@ -154,6 +156,27 @@
 
 ## 抓取与索引
 
+### 汽配站索引从 352,000 页跌至 1 页（Glenn Gabe 个案）
+- 结论：Glenn Gabe 复盘一家经营 20 年以上、未点名的配件电商站：2026 年 2 月前约有 352,000 个索引页，随后在没有 Search Console 人工处理通知的情况下逐步掉出索引，到 2026 年 12 月只剩首页 1 页。自然订单从每月约 680 单跌到约 100 单，累计营收损失约 130 万美元。站点后来用 AI 给约 20 万个薄产品页补写描述，情况没有好转。这是顾问个案，公司未公开，数字无法独立复核；Google 没有就该站发表评论。不能把这一例写成所有大型 SKU 站都会被整站清出索引。
+- 证据：Glenn Gabe 2026-12-16 案例文（页面 12-29 更新）及 12-30 The Edward Show 访谈，经 PPC Land 转述。索引轨迹：2 月中约 315,000，2 月底约 290,000，5 月初约 25,000，5 月 10 日 126，8 月中 6，12 月 1。多数 URL 先进入「Crawled - currently not indexed」，随后大量转为「Discovered - currently not indexed」。目录约 536,000 个产品页，站长称库存约 2,000、上年售出约 7,000 个 SKU。整改后仅保留约 494 个产品页和 146 个分类页可索引，但截至案例发布时尚未恢复。Gabe 称近几个月接到更多类似整站去索引求助，但未给出可核总数。竞品中仍有同类大目录站保持索引，说明这不是整个配件垂类一起消失。
+- 怎么做：大型 SKU / pSEO 站按无库存、近 12 个月零成交、零点击分层处理薄页，用 `noindex` 或 `404/410`，并盯住从 Crawled 恶化为 Discovered 的信号。索引下滑后不要再用 AI 批量补写数万页描述来「补救」。清理后要同步提升留下的核心页，补独家数据和人工描述。不要指望换域名带走质量信号。恢复可能要数月甚至更久，案例本身尚未证明砍页就能回来。
+- 来源：Glenn Gabe，2026-12-16，https://www.gsqi.com/marketing-blog/google-algorithmically-deindexed/ ；PPC Land，2026-12-30，https://ppc.land/google-listed-352-000-of-a-shops-pages-now-it-lists-one/
+- 首次收录：2027-01-01；最后更新：2027-01-01
+
+### Mueller：清理低质 AI 页时 noindex 与 404 都会退索引
+- 结论：John Mueller 在 2026-12-31 回复一个曾上线 10 万+ 模板化 AI 页、随后几乎全部 `noindex` 的站长：`noindex` 和 `404` 都会让页面退出搜索索引；有人说 `noindex` 不会退索引，这不正确。Search Console 仍显示约 18,000 页为已抓取未索引，只说明报告滞后，不代表这些页还在继续扣分。页面可能数月才被重抓。若在 Google 读到 `noindex` 之前就用 `robots.txt` 挡住目录，爬虫看不到 `noindex`。Mueller 同时说，若大部分页已经掉出索引，再用 `robots.txt` 屏蔽也可以，尤其是抓取本身给站点造成负担时。只删低质页不会自动让剩下的站点变高质量，还要把留存页做成真正有用、有区分度的内容。
+- 证据：SER 转述 Mueller 的 Bluesky 回复原文。这是针对「先 noindex、再误用 robots.txt」的个案答复，不是新的全站政策公告。
+- 怎么做：批量清理低质 AI / 模板页时，优先 `noindex` 或 `404`，等 Google 重抓后再考虑用 `robots.txt` 减负。不要把 GSC 里残留的「已抓取未索引」当成还在扣分。清理后继续改留存页，不要只做最小删除。急需从结果中拿掉、但仍要退索引的，URL 移除工具只影响展示，仍需 `noindex`。
+- 来源：SER（Barry Schwartz），2026-12-31，https://www.seroundtable.com/google-ai-content-removal-42875.html
+- 首次收录：2026-12-31；最后更新：2027-01-01
+
+### 图片搜索流量归零时 Mueller 建议先查整站质量
+- 结论：有站长记录 2026-02-24 起 Google 图片搜索展示几乎归零，网页搜索仍在，`site:` 在图片标签页无结果。John Mueller 回复：若技术项已排除，通常应回到整站质量；并指出该站有大量看起来像 AI 写的内容和 AI 图。他没有排除当时可能有图片相关改动，但也说自己并不知道有大量用户反馈图片结果缺失。这是个案加论坛同类反馈，不是已宣布的图片搜索更新。
+- 证据：SER 2026-12-28 报道 Bluesky 帖与 Mueller 回复；站长称多个国家站点同期图片展示掉约 99.9%，网页和 Lens 仍在。SEO Südwest 同期转述。样本量和是否同一原因尚未被 Google 确认。
+- 怎么做：图片流量归零而网页收录正常时，先查 robots、noindex、图片抓取状态码，再按整站质量清理薄内容和过密广告。不要只改 `alt` 文本。把网页流量和图片流量分开看，避免把图片标签页问题误判成整站网页除名。
+- 来源：SER（Barry Schwartz），2026-12-28，https://www.seroundtable.com/google-image-traffic-drop-site-quality-42861.html ；SEO Südwest，https://www.seo-suedwest.de/11095-kompletter-traffic-aus-bildersuche-weg-google-raet-zum-pruefen-der-websitequalitaet.html
+- 首次收录：2026-12-29；最后更新：2027-01-01
+
 ### Google 提示托管在 GitHub 域名的站点更易触发谨慎索引
 - 结论：John Mueller 在 Reddit 明确表示 `github` 域名下存在大量可疑/低质内容，Google 会对其采取更谨慎的索引策略，甚至可能不读取或忽略 Sitemap。这是针对共享托管域名的索引谨慎，不是对 GitHub 代码仓库本身的全面除名。
 - 证据：SER 报道 Mueller 的 Reddit 回复；12-30 日报将 SER、@rustybrick 与 @seroundtable 合并为同一事件。
@@ -188,7 +211,9 @@
 - 证据：Google 官方说明（SER 报道）加 Glenn Gabe 的诊断经验。
 - 怎么做：删页面时，有对应替代页的才 301 到替代页；没有的直接返回 404 或 410，不要批量跳首页。Search Console 里的 404 报告不必逐条「修复」。Google 推荐做自定义 404 页面（放站内搜索、热门分类、联系入口），同时保持 404 状态码。
 - 来源：SER，2026-10-28，https://www.seroundtable.com/google-404-errors-42405.html ；SEJ（Roger Montti），2026-10-29，https://www.searchenginejournal.com/google-recommends-using-custom-404-error-pages/594908/ ；@glenngabe，https://x.com/glenngabe/status/2115486970805698705 ；@rustybrick，https://x.com/rustybrick/status/2115463187050975324 ；引用链接：无
-- 首次收录：2026-10-29；最后更新：2026-10-29（晚班补充）
+- 补充（2027-01-01）：WebRankInfo 法语实务再次强调过期 SKU 若无等价替代页，优先 410，而不是全部 301 到首页。这与本条既有结论一致。
+- 来源补充（2027-01-01）：WebRankInfo，https://www.webrankinfo.com/dossiers/strategies-de-liens/tutoriel-redirections
+- 首次收录：2026-10-29；最后更新：2027-01-01
 
 ### 定期看抓取统计报告，长重定向链本身不是问题，URL 参数工具不会回来
 - 结论：John Mueller 说 Search Console 的 Crawl Stats（抓取统计）报告被低估，应定期检查有没有异常抓取或抓取耗时突然变长，及早发现可以避免 Google 大幅降低抓取频率（降下来后恢复要时间）。他没见过网站单纯因为重定向链长而出问题，Google 通常能学到最终地址直接抓取。URL 参数工具基本确定不会回来，Google 改为自动理解 URL 参数。
@@ -217,7 +242,9 @@
 - 证据：Search Console 帮助文档新旧版本对比（SER 截图和存档）；Mueller 在 Bluesky 的回答；Glenn Gabe 称手上有几个站点级质量算法导致索引严重下滑的案例。
 - 怎么做：不按这个状态的总数报警；只拿收入页、核心分类页做网址检查；先排除 robots、noindex、canonical、防火墙等技术原因；仍有大批重要页不收录时，按整站质量处理（合并或删除薄内容、低质页面）。
 - 来源：SER（Barry Schwartz），2026-11-03，https://www.seroundtable.com/google-updates-crawled-currently-not-indexed-42450.html ；SER，2026-11-03，https://www.seroundtable.com/google-quality-issues-home-page-indexed-42439.html ；@rustybrick，https://x.com/rustybrick/status/2117727810772988251 ；@glenngabe，https://x.com/glenngabe/status/2117605673672311192 ；SER（Barry Schwartz），2026-11-11，https://www.seroundtable.com/google-crawled-discovered-currently-not-indexed-42507.html ；@rustybrick，https://x.com/rustybrick/status/2120497093139710008 ；@glenngabe，https://x.com/glenngabe/status/2120505616791662953 ；引用链接：https://support.google.com/webmasters/answer/7440203?hl=en 、https://support.google.com/webmasters/contact/indexing_issue_form 、https://bsky.app/profile/johnmu.com/post/3mzdlayvttk22
-- 首次收录：2026-11-04；最后更新：2026-11-12
+- 补充（2027-01-01）：Glenn Gabe 的配件站个案里，掉出索引的 URL 先大量进入「Crawled - currently not indexed」，随后转向「Discovered - currently not indexed」，最终只剩首页。这与「比例很高时通常是整站质量问题」一致，但仍是单一个案。Mueller 12-31 另说明：主动 `noindex` 后 GSC 仍列出大量「已抓取未索引」，可以只是报告滞后，不等于这些页还在继续扣分。详见「汽配站索引从 352,000 页跌至 1 页」和「Mueller：清理低质 AI 页时 noindex 与 404 都会退索引」。
+- 来源补充（2027-01-01）：Glenn Gabe，https://www.gsqi.com/marketing-blog/google-algorithmically-deindexed/ ；SER，https://www.seroundtable.com/google-ai-content-removal-42875.html
+- 首次收录：2026-11-04；最后更新：2027-01-01
 
 ### 迁移到 CDN 会让 Google 抓取暴增：预热缓存、放行已验证爬虫，临时降速用 429/503
 - 结论：Google 按服务器响应速度和稳定性计算抓取容量上限（hostload），站点切到 CDN 后响应变快，抓取速度会逐步上升；但新 CDN 是冷缓存，爬虫遍历大量网址时每个首次请求都要回源，源站压力反而可能暴增。此时一刀切开启机器人防护或验证码，会把 Googlebot 挡在挑战页外，Google 会认为网站受限或故障而退避，页面和购物商品会逐步掉出搜索。
@@ -240,7 +267,16 @@
 - 证据：John Mueller 在 Bluesky 回复一个「域名迁走已 10 个月仍不能正常被收录」的案例时写：「迁站并不会改善站点的整体质量」，并建议先思考这个站想给网络带来什么价值；Search Engine Roundtable 指出这与约一个月前一条 Reddit 讨论中他的回应类似。Glenn Gabe 补充：如果站点本就有明显质量问题、又被大更新打到，只改域名救不了；他观察到过去一年因域名更换搞砸而咨询的人明显变多。
 - 怎么做：核心更新期间不要把换域名当成自救。迁站前先解决质量问题；已经迁过、长期收录不好的，回到内容、业务和整站价值，而不是再迁一次。Search Console 的地址变更和正确重定向解决不了「质量系统不认可」。
 - 来源：SER（Barry Schwartz），2026-11-17，https://www.seroundtable.com/google-site-move-quality-42545.html ；@rustybrick，https://x.com/rustybrick/status/2122671437320212976 ；@glenngabe，https://x.com/glenngabe/status/2122679510172574161 ；引用链接：https://bsky.app/profile/johnmu.com/post/3n2gs5wr3cc25
-- 首次收录：2026-11-18；最后更新：2026-11-18
+- 补充（2027-01-01）：Mueller 12 月底另答复一年后从新域迁回旧域（A→B→A）不违反政策，但迁站本身有风险，而且所谓暂时波动有时会拖得很长。详见「一年后迁回旧域名不违规但有长期波动风险」。这与「迁站不改善质量、不要来回折返」一致，不是鼓励回滚。
+- 来源补充（2027-01-01）：SER，2026-12-30，https://www.seroundtable.com/google-reverting-site-move-42862.html
+- 首次收录：2026-11-18；最后更新：2027-01-01
+
+### 一年后迁回旧域名不违规但有长期波动风险
+- 结论：John Mueller 回复一个从 15 年老域 A 迁到新域 B、一年后又迁回 A 的站长：没有政策禁止一年后迁回。但迁站（包括同域内迁移）都有风险，至少会暂时波动，而且有时这个「暂时」会很长。他建议不要轻易换域名，按未来 5 到 10 年的站点位置来决定；必须长期持有旧域名以维持重定向，并防止别人抢注后挂上无关内容。迁移时要覆盖 `http/https`、`www/non-www`，旧域 `robots.txt` 要么跳转要么允许抓取，也不能让 CDN 拦截对旧域的请求。SER 同时指出，Mueller 近来还说过迁站结果不可预测、可能掉排名、不会提升站点质量，并且不建议来回折返。
+- 证据：SER 2026-12-30 转述 Mueller 的 Reddit 回复原文。这是政策与操作边界说明，不是「迁回就能恢复原排名」的保证。
+- 怎么做：不要把 A→B→A 当成常规优化。若必须迁回，先确认新旧域名都在自己控制下并打开自动续费；逐条 301 到对应 URL，不要整站跳首页；检查四种主机名组合、旧域 robots.txt 和 CDN/WAF 是否把 Googlebot 挡在跳转之前。旧域过期被抢注会连累主站。1 月核心更新窗口内不要做这类折返迁移。
+- 来源：SER（Barry Schwartz），2026-12-30，https://www.seroundtable.com/google-reverting-site-move-42862.html
+- 首次收录：2026-12-30；最后更新：2027-01-01
 
 
 ## 技术 SEO
@@ -282,6 +318,13 @@
 - 来源：FBI IC3 FLASH，2026-11-16，https://www.ic3.gov/CSA/2026/261116.pdf ；SER（Barry Schwartz），2026-11-17，https://www.seroundtable.com/fbi-says-seo-poisoning-led-to-28-million-in-ransomware-payments-42546.html ；Bill Hartzer，https://www.billhartzer.com/seo/fbi-gootloader-seo-poisoning-wordpress/ ；@rustybrick，https://x.com/rustybrick/status/2122673960428917105 ；引用链接：无
 - 首次收录：2026-11-18；最后更新：2026-11-18
 
+### Vibe-coded 站点常见客户端渲染导致爬虫读不到正文
+- 结论：Semrush 2026-12-29 技术指南指出，用 Replit、Lovable、Bolt.new 等 AI 速建的站点，页面在浏览器里可以看起来正常，但若默认走客户端 JavaScript 渲染，服务器返回的原始 HTML 可能几乎是空的。Google 能渲染 JS，但渲染更慢，晚加载或点击后才出现的内容可能被漏掉；多数 AI 爬虫不执行 JS。上线前要用「查看源码」和 Search Console 网址检查，确认标题、正文和内链出现在无 JS HTML 里。缺 SSR / 预渲染、Metadata 和内链断层是常见问题。这是技术审计清单，不是 Google 新排名规则。
+- 证据：Semrush Blog（Tushar Pol），2026-12-29。指南同时建议绑定自有域名，不要长期停在平台子域。
+- 怎么做：AI 速建站上线前抽查无 JS 源码，并用 GSC「测试实际网址」看渲染后 HTML。正文缺失就改 SSR 或预渲染，并补齐 title、canonical 和可抓取内链。能上自有域名的不要停在 `*.lovable.app` 一类平台子域。
+- 来源：Semrush，2026-12-29，https://www.semrush.com/blog/seo-for-vibe-coded-websites/
+- 首次收录：2026-12-29；最后更新：2027-01-01
+
 
 ## 外链
 
@@ -300,7 +343,9 @@
 - 证据：Mueller 在 Reddit r/TechSEO 的回复（站长问 Semrush 每天报新垃圾外链、GSC 却没显示），SER 报道。
 - 怎么做：不要拿 GSC 链接报告当完整外链清单，也不要因第三方工具报垃圾外链就 disavow；只有自己买过链接、做过链接交换或收到人工处理通知时才清理。
 - 来源：SER，2026-10-29，https://www.seroundtable.com/google-search-console-does-not-show-all-links-42407.html ；@rustybrick，https://x.com/rustybrick/status/2115773464275472622 ；引用链接：https://www.reddit.com/r/TechSEO/comments/1xgu00v/getting_spam_backlinks_every_day_semrush_shows/
-- 首次收录：2026-10-29；最后更新：2026-10-29
+- 补充（2027-01-01）：周报记录 GSC 链接报告 12-25 完成例行刷新，可导出留档，但仍是抽样，不能单凭一次波动判定丢链。怎么做维持：随机垃圾外链继续忽略，不盲目 disavow。
+- 来源补充（2027-01-01）：@rustybrick，https://x.com/rustybrick/status/2136431135160758767
+- 首次收录：2026-10-29；最后更新：2027-01-01
 
 ## 外链、Digital PR 与站外信号
 
@@ -323,7 +368,9 @@
 - 证据：Page One Power / Linkarati 研究页，样本为 98 个问题、811 次 AIO 引用。
 - 怎么做：把核心外链直接指向最重要的产品页和内容页，而不只指向首页。评估外链时看具体落地页的引用域数量与页面相关性，不要只看域名 DR。
 - 来源：Page One Power，https://www.pageonepower.com/linkarati/its-the-page-not-the-domain-pages-with-51-links-got-cited-2.5x-more-in-googles-ai-overviews-study
-- 首次收录：2026-12-27；最后更新：2026-12-27
+- 补充（2027-01-01）：德语机构 Seokratie（Julian Dziki，2026-12-17）认为外链对 Google 和 AI 搜索的作用已很小，Offpage 应转向品牌提及。这是机构观点，与 Page One Power 的页面级外链相关性数据构成分歧。怎么做上补充：同时监测外链和无链接品牌提及，用自己站点的数据决策，不要只按其中一方停掉或加码外链。
+- 来源补充（2027-01-01）：Seokratie，https://www.seokratie.de/onpage-offpage-seo-geo/
+- 首次收录：2026-12-27；最后更新：2027-01-01
 
 ### Semrush 100 万非品牌词实证：高传播原创研究可绕过单站 robots.txt 进入 LLM 训练语料
 - 结论：Semrush 基于 100 万非品牌词的实证指出，高传播 Digital PR 原创研究可突破单站 `robots.txt` 封锁进入 LLM 训练语料。关闭联网搜索时 ChatGPT 仍有约 26% 回答提及品牌（联网为 39%）。Semrush 自身一篇获 10,000+ 外链、近 3,000 引用域的研究，即便部分头部媒体屏蔽爬虫，仍通过二次引用扩散进入 ChatGPT 与 Claude 训练语料。
@@ -338,6 +385,13 @@
 - 怎么做：工具站与 SaaS 站砍掉同质化小工具，集中打磨结合专有数据集的高壁垒免费工具页。联盟评测与垂直内容站优先在核心商业词上嵌入免费计算器、选型器或检测工具页，但不要批量铺无状态简易计算器。
 - 来源：SEO Südwest，https://www.seo-suedwest.de/11096-google-empfiehlt-das-bauen-von-tools-allerdings-sollten-sie-schwer-zu-kopieren-sein.html ；SER，https://www.seroundtable.com/tools-affiliate-content-problem-42856.html
 - 首次收录：2026-12-30；最后更新：2026-12-30
+
+### Semrush《AI Visibility Index 2026》对外链与品牌提及的专家观点
+- 结论：这是**专家观点 / 厂商研究口径**，不是 Google 排名规则。Semrush 2026 年 12 月发布《AI Visibility Index 2026》年度回顾与 2027 展望，公开页写明由搜索行业、Semrush 与 Adobe 专家组讨论 2027。可公开核对的相邻口径是：品牌提及和被引用是两件不同的事，提及更多来自品牌权威与品类匹配，引用更多来自内容深度；外链质量通常比单纯数量更相关，无链接品牌提及需要单独追踪。周报把该 Index 概括为 2027 年最先失效的三类打法是广撒网外链群发、劫持 Reddit 讨论帖刷硬广、缺乏增量的「终极指南」。本班未能打开需登记下载的完整报告正文，因此这三句只保留为周报转述的专家观点，不写入已确认策略。
+- 证据：Semrush AI Visibility Index 下载页写明 Flagship Report Published December 2026，并提供 Year in Review and the Year Ahead；H1 报告公开材料区分 mentions 与 citations。Semrush 2026-11-30 Reddit 指南主张把 Reddit 当客户洞察，而不是硬广位。完整 2027 专家组原文需下载报告后才能逐句核对。
+- 怎么做：外链和品牌工作继续以可核对的一手来源为准：原创数据 Digital PR、少而精难复制的工具、页面级相关外链。不要按未核对的「三类打法」清单去停掉全部外链或全部指南页。Reddit 上只做真实、符合版规的专业回复，不刷硬广。报告同时看 follow、nofollow 和无链接提及。
+- 来源：Semrush AI Visibility Index 下载页，https://ai-visibility-index.semrush.com/downloads/review-2026-outlook-2027 ；Semrush Reddit 指南，2026-11-30，https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/ ；周报转述（专家观点，完整报告未在本班打开），`seo-kb/weekly/2027-01-01-weekly-summary.md`
+- 首次收录：2027-01-01；最后更新：2027-01-01
 
 ## 本地 SEO
 
@@ -410,6 +464,13 @@
 - 来源：SER，https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html ；@gaganghotra_，https://x.com/gaganghotra_/status/2136859562267557951 、https://x.com/gaganghotra_/status/2137283235956850806
 - 首次收录：2026-12-27；最后更新：2026-12-28
 
+### Joy Hawkins：美国区 AI Mode 本地付费结果与自然商家列表融合（待观察）
+- 结论：Joy Hawkins 于 2026-12-31 发帖称，Google 正在把 AI Mode 里的本地付费结果排成与自然本地商家列表很接近的样式，并类比 2025 年本地三件套广告被常态化。她判断这还可能继续上移。这是美国区一线观察，Google 未发对应公告，也还不能写成已全量上线。它影响的是本地结果里付费与自然的可区分度，不是 GBP 排名公式变更。
+- 证据：@JoyanneHawkins 原帖及配图，2026-12-31 18:12 UTC。帖文未给出覆盖查询比例或国家清单。周报将其标为美国个案、尚未全量，与目前可见证据一致。
+- 怎么做：美国市场本地商家和多门店品牌，抽查核心本地词在 AI Mode 里的付费/自然混排，截图留档。继续把 GBP 类目、真实评论和商家回复做完整。解读来电和到店时，把广告位和自然推荐分开，不要把混排后的曝光都算成自然排名上升。其他市场先观察，不要按美国截图改全球策略。
+- 来源：@JoyanneHawkins，2026-12-31，https://x.com/JoyanneHawkins/status/2138699859062333645
+- 首次收录：2026-12-31；最后更新：2027-01-01
+
 ## 内容与 E-E-A-T
 
 ### Facebook Answers 约 600 万 AI 页进索引：先监控勿仿造
@@ -464,9 +525,18 @@
 ### Google Shopping 改用 LLM 按购买场景聚类查询
 - 结论：Google 披露基于 LLM 的购物查询主题发现算法：传统向量嵌入只捕捉「用了什么词（what）」而损失「为什么搜（why）」的细粒度上下文，改用 LLM 直接归类自然语言购物查询并发现新兴主题。12-30 法语媒体进一步报道 Google Research 说明 Shopping 已用 LLM 按「婚礼穿搭」「恢复运动」等购买场景而非单一商品词聚类搜索需求并驱动 AI Insights。
 - 证据：Search Engine Journal 报道 Google 购物查询主题发现研究；Abondance 转述 Google Research 的 Shopping 场景聚类说明。
-- 怎么做：跨境电商与导购站把分类页与专题从「堆砌近义词」转向按具体使用场景、痛点与决策原因组织内容。海外电商站分类页与导购专题从纯 SKU 属性词升级为「场景/需求型」专题集群。
+- 怎么做：跨境电商与导购站把分类页与专题从「堆砌近义词」转向按具体使用场景、痛点与决策原因组织内容。海外电商站分类页与导购专题从纯 SKU 属性词升级为「场景/需求型」专题集群。分类页还要保留指向商品页的正常 HTML 链接，并写独立文案，避免商品页只能靠 Sitemap 被发现。
 - 来源：Search Engine Journal，https://www.searchenginejournal.com/googles-new-topic-discovery-algorithm-for-classifying-shopping-queries/603110/ ；Abondance，https://www.abondance.com/20261229-3219646-google-shopping-llm-regroupement-requetes.html
-- 首次收录：2026-12-29；最后更新：2026-12-30
+- 补充（2027-01-01）：西语与日语一线提醒，分类页既不能剪断到商品页的 HTML 入口，也不能做成没有独立文案的纯列表空壳。这是实操补充，不是 Shopping 算法公告。
+- 来源补充（2027-01-01）：@isocialwebseo，https://x.com/isocialwebseo/status/2136798782616383527 ；@katsanseo，https://x.com/katsanseo/status/2137170977041551750
+- 首次收录：2026-12-29；最后更新：2027-01-01
+
+### 欧盟 Shopping CSS 竞价轮播位：Google 中标时显示 “Google with participating sites”
+- 结论：Google 在欧盟搜索结果上线新的 Shopping 广告轮播，比较购物服务（CSS）可以竞价争夺该位置。Google 自己赢得该位时，会显示 Google 标志和 “Google with participating sites”。这是欧盟购物广告位变化，会挤压首屏商业位置，不是自然排名规则改写。
+- 证据：SER 2026-12-29 报道，并附 Thomas Eccel 的 LinkedIn 截图。此前已有不同 CSS 中标的截图。
+- 怎么做：面向欧洲的电商和比价站评估是否接入头部 CSS，并单独记录欧盟 SERP 首屏购物广告位。不要把该轮播里的曝光直接算成自然购物排名。
+- 来源：SER（Barry Schwartz），2026-12-29，https://www.seroundtable.com/google-shopping-participating-sites-42850.html
+- 首次收录：2026-12-29；最后更新：2027-01-01
 
 ### 按地理区域复制库存页不如在单页展示分区库存
 - 结论：覆盖多城市的市场平台或电商，不要为「每个商品 × 每个地区」各做一张库存着陆页。更稳妥的做法是保留单一产品页，在页内用共享库存区和各地点细节展示有货情况。大量地理页共享相同主内容，有门口页和索引管理风险。
@@ -525,9 +595,11 @@
 ### 非官方 GSC MCP（searchconsole.googleapis.com/mcp）经 John Mueller 12-24 确认非官方且将下线，长期集成应使用官方 Search Console API
 - 结论：`searchconsole.googleapis.com/mcp` 可让 AI 助手读取点击、展示、CTR、排名及生成式 AI 数据，但不含网址检查和站点地图。2026-12-24 John Mueller 确认它不是官方 MCP，并且会被下线；长期集成应使用官方 Search Console API。12-25 实测其文档页已下线，端点暂仍返回数据（仅剩 `sites_list` 与 `query` 两个只读工具）。12-24 信源清单当时仍把它标为「尚未正式宣布、待观察」，该口径已被 12-24 官方人员确认覆盖。
 - 证据：SER 报道 MCP 将被下线；Mueller 12-24 表态；12-26 日报记录文档页下线与端点残留。社区随后出现开源替代如 Suganthans-GSC-MCP，那是第三方方案，不是 Google 官方服务。
-- 怎么做：生产报表一律切回官方 Search Console API（含 12-09 起的生成式 AI 范围）。此前测试过的账号主动撤销已授予的 OAuth 权限。不要把临时可用当成官方发布，也不要把社区开源 MCP 写成 Google 官方接口。
+- 怎么做：生产报表一律切回官方 Search Console API（含 12-09 起的生成式 AI 范围）。此前测试过的账号主动撤销已授予的 OAuth 权限。不要把临时可用当成官方发布，也不要把社区开源 MCP 写成 Google 官方接口。若评估社区自托管替代，先当第三方工具审计权限，不要接进未隔离的生产账号。
 - 来源：SER，https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html ；早期报道，https://www.seroundtable.com/google-search-console-mcp-42834.html ；@gaganghotra_，https://x.com/gaganghotra_/status/2136551269099876385 ；@isocialwebseo，https://x.com/isocialwebseo/status/2136427474548330779
-- 首次收录：2026-12-25；最后更新：2026-12-26
+- 补充（2027-01-01）：周报继续把 Suganthans-GSC-MCP 列为社区自托管替代，并重申它不是 Google 官方服务。生产流程仍应回到官方 Search Console API。
+- 来源补充（2027-01-01）：Suganthans-GSC-MCP，https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP
+- 首次收录：2026-12-25；最后更新：2027-01-01
 
 ### Ahrefs DR4：子域名独立评分，12 月 1 日切换前先预览
 - 结论：Ahrefs 新一代 Domain Rating（DR4）计划 2026 年 12 月 1 日上线：子域名独立计分；影响 DR 的域名池约减半至约 1.32 亿；官方测试称与 Google 排名相关性较现行模型强约 2.5 倍。同期上线 Traffic Analytics。这是工具指标变更，不是 Google 算法更新。
@@ -550,7 +622,9 @@
 - 证据：Glenn Gabe 帖与 SER 报道，引用 Sistrix、Ahrefs、Semrush；西语 20 品牌 SERP 实测来自 @isocialwebseo。西语样本是 20 个品牌首页核查，不是全球全量。
 - 怎么做：依赖 LinkedIn 公司页或 Pulse 做品牌词/寄生排名的 B2B 与 SaaS 站，尽快把核心转化承接页收回自有官网。B2B 与出海品牌不要把公司核心介绍只放在 LinkedIn，要在自有官网建设高权重品牌/实体落地页。
 - 来源：@glenngabe，https://x.com/glenngabe/status/2137640894413344777 ；SER，https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html ；SISTRIX，https://www.sistrix.de/news/google-core-update-dezember-2026/ ；@isocialwebseo，https://x.com/isocialwebseo/status/2137820971306266688
-- 首次收录：2026-12-29；最后更新：2026-12-30
+- 补充（2027-01-01）：日语从业者 @request0218 称，相对 2026 年秋季峰值，Yahoo!知恵袋流量约降 43%、note.com 约降 35%。这是单作者晒图，不是官方全站统计，但方向与「不要把核心获客押在第三方 UGC」一致。日本出海站同样应把品牌词和商业词承接页放回自有域。
+- 来源补充（2027-01-01）：@request0218，https://x.com/request0218/status/2137342125977346135
+- 首次收录：2026-12-29；最后更新：2027-01-01
 
 ### Google AI Overviews 与 AI Mode 追问框上线自动补全、内嵌类正文描述型广告增多，以及 Google Shopping 改用 LLM 按购买场景聚类查询
 - 结论：自 2026-12-25 起，Google 在 AI Overviews 与 AI Mode 的「Ask Anything」追问框广泛推送输入联想建议（Autocomplete），会进一步拉长用户站内多轮对话并分流浅层信息点击。12-27 一线已观察到 AI Overviews 出现建议自动补全文本测试，12-29 SER 与 r/SEO 确认广泛推送。补充（2026-12-30）：多位分析师监测到 AIO 内部出现语气酷似正文回答的赞助商广告（开启个性化时更频繁），进一步模糊自然答案与付费边界。Shopping 侧 Google 改用 LLM 按购买场景聚类查询，详见「电商与购物结果」。
@@ -616,6 +690,13 @@
 - 来源：@GoSailGlobal（Jason Zhu），2026-11-20，https://x.com/GoSailGlobal/status/2123630103213363487 ；引用链接：https://agentskillshub.top/best/ ；相似讨论：https://x.com/GoSailGlobal/status/2118715691759239553
 - 首次收录：2026-11-20；最后更新：2026-11-20
 
+### SE Ranking 法国 5,729 站：传统搜索点击下跌，AI 答案仅补回约三成
+- 结论：SE Ranking 分析 5,729 个法国站点 2026 年 6–11 月的 Search Console 点击：典型站点（中位数）Google 点击下降 23.6%，71.5% 的站点 11 月点击低于 6 月。全样本传统搜索点击在 6 月到 11 月间减少 2,370 万，11 月 AI Overviews 与 AI Mode 带来 720 万点击，相当于传统搜索每失去 10 次点击，AI 答案大约补回 3 次。大站与中小站都大约失去四分之一点击。11 月典型站点约 14.6% 的 Google 点击来自 AI 答案。研究自己写明这是观察性相关，不能把跌幅全部归因于 AI 功能；样本仅限法国、且站点需每月至少 100 次来自法国的 Google 点击。不要把「11 月 AI 点击 720 万」理解成已经补回全部损失：6 月全样本 Google 点击 7,060 万，11 月 5,410 万，净少约 1,640 万。
+- 证据：SE Ranking（Yulia Deda），2026-12-28。方法：GSC，国家按搜索者位置过滤法国；AI 点击取自生成式 AI 报告，该报告点击已包含在网页搜索总点击中。约 2,000 个有两年数据的站点对照显示，2025 年 6–11 月点击基本持平，2026 年同期持续下降。站点规模分组：月点击 100–1,000 为 -22.6%，1,000–10,000 为 -25.9%，超过 10,000 为 -25.5%。不同垂类未在摘要中完整拆开。
+- 怎么做：法国及后续上线 AI 搜索的市场，用 GSC 把总点击、传统网页点击和 AI 点击分开看。AI 点击占比上升，也可能只是传统点击掉得更快。KPI 从总点击转向高意图商业词转化、线索成本，以及去掉品牌词后的非品牌增量。用 2025 年同期对照季节性。不要把法国中位数直接套到其他国家或其他垂类。
+- 来源：SE Ranking，2026-12-28，https://seranking.com/blog/google-ai-answers-vs-traditional-search-france/
+- 首次收录：2026-12-28；最后更新：2027-01-01
+
 ### AI 概览中首条内嵌链接落到答案前三分之一的比例两个月下降约 25 个百分点
 - 结论：Peec AI 的 David Konitzny 观察，Google AI 概览里第一条内嵌链接出现在答案前三分之一的比例，已从 2026-09-21 的 76.8% 降到 2026-11-20 的 51.8%，两个月下降约 25 个百分点，并在 10 月 9 日和 10 月 30 日附近出现两轮明显下滑。即便仍被引用，链接也更常出现在答案更靠后的位置。
 - 证据：Konitzny 称分析了超过 8800 万次对话以追踪首条链接位置（X 帖时间为北京时间 2026-11-23 21:00）。Search Engine Roundtable（Barry Schwartz，北京时间 2026-11-24 20:21）转述了上述比例和两次下滑时间点。原帖和报道在收录时互动都还很低；国家、语言和设备等数据口径在转述中没有完整展开。
@@ -675,6 +756,20 @@
 - 来源补充（2026-12-25）：SER，https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html ；Semrush，https://www.semrush.com/blog/poisoned-serps/
 - 首次收录：2026-11-03；最后更新：2026-12-25
 
+### GSC 低排名却出现异常高 CTR，需排查 Bot 污染
+- 结论：SEO Südwest 记录一个电商页：2026-10-16 平均排名 14.5、123 次展示、0 点击；2026-12-04 平均排名掉到 40.2 后，37 次展示却有 7 次点击，CTR 18.9%。作者认为这更像 Bot 点击被计入 Search Console，而不是真人从很靠后的位置大量点击。Glenn Gabe 转发预警数据可能被污染。这与既有「点击暴增可能是自动化点击」是同一类衡量问题，但这次形态是低排名配异常高 CTR，不是整站点击垂直尖峰。Google 尚未确认原因。
+- 证据：SEO Südwest（Christian Kunz），2026-12-27，单页前后对照；作者建议用 Analytics 互动率交叉验证。单页样本，不能推广成所有站点的 GSC 都已失真。
+- 怎么做：看到「排名很靠后、CTR 却异常高」时，先对 GA4 互动率和服务器日志，再决定是否改标题或把它写成流量回暖。周报和客户汇报不要只报 GSC 点击。与 10 月底到 11 月初的点击尖峰分开标注。
+- 来源：SEO Südwest，2026-12-27，https://www.seo-suedwest.de/11093-google-search-console-zeigt-unnatuerliche-klickrate-hinweis-auf-verunreinigte-daten.html ；@glenngabe，https://x.com/glenngabe/status/2137179541479248198
+- 首次收录：2026-12-28；最后更新：2027-01-01
+
+### googsrc=ai-uk 会把部分 ChatGPT 访问算进 Google AI 渠道
+- 结论：Google 在英国 AI 结果链接上附加 `googsrc=ai-uk`。Peec AI 的 David Konitzny 发现，带该参数的链接也出现在 ChatGPT 的来源链接里：约占英国「带来源的 ChatGPT 对话」的 3.8%，一个月前不到 0.1%。Glenn Gabe 称在 Brand Radar 里也看到同样 URL。若分析工具只按这个参数过滤，ChatGPT 来的访问可能被算进 Google AI 渠道。SER 推测这可能意味着 ChatGPT 仍在使用 Google 结果或第三方 SERP 数据，这是媒体推断，OpenAI 与 Google 均未确认。参数目前只针对英国用户。
+- 证据：SER 2026-12-31 转述 Konitzny 原帖与 Glenn Gabe 评论。3.8% 来自 Peec AI 样本，不是 Google 官方统计。
+- 怎么做：英国市场统计 Google AI 点击时，不要只看落地 URL 是否含 `googsrc=ai-uk`。同时看 session source / HTTP Referer，把 `chatgpt.com` 拆出去。Referer 可能为空，无法归因的访问单独列出。非英国市场目前不必按这个参数改报表。
+- 来源：SER（Barry Schwartz），2026-12-31，https://www.seroundtable.com/chatgpt-google-ai-url-42877.html ；@glenngabe，https://x.com/glenngabe （SER 引述其 2026-12-30 帖）
+- 首次收录：2026-12-31；最后更新：2027-01-01
+
 ### Search Console 点击暴增可能是自动化点击：按排名大于 10、页面或国家过滤后再报数
 - 结论：2026 年 10 月 31 日到 11 月 2 日，部分网站的 Search Console 点击数出现垂直尖峰而展示基本不变，大部分网站不受影响。拆数据看，点击集中在排名第 11 到 55 位的页面，点击率 45% 到 100%，常是 1 次展示 1 次点击，还有同一问题的几十个改写变体，像是爬虫、刷点击率机器人或 AI 智能体在点结果，Google 的机器人点击过滤没拦住。Google 暂未说明，SER 认为可能是 bug；有网站在 API 里看得到尖峰，网页界面里看不到。补充（2026-11-05）：Joy Hawkins、Glenn Gabe 和 SER 更新称，部分受影响站点在次日或 11 月 4 日尖峰已回落，Barry Schwartz 写明仍未收到 Google 回复。补充（2026-11-13）：Google 11 月 12 日只公布了生成式 AI 报告 11 月 9–11 日展示少记的日志错误，Glenn Gabe 指出说明里没有提到网页搜索报告的点击暴增，这次尖峰仍无官方解释。
 - 证据：Marie Haynes 对 3 个不同行业网站的原始 API 数据分析（其中一个长尾页从每天 0 到 1 次点击变成 40 次，全部来自加拿大，平均排名 14.6）；Joy Hawkins、Glenn Gabe 在多个网站上看到同样现象，Glenn Gabe 认为像调研产品或服务的 AI 智能体；Joy Hawkins 11 月 4 日截图称「Today it's back to normal」，Glenn Gabe、rustybrick 同步观察到部分站点回落。
@@ -708,9 +803,10 @@
 ### Sedo 2027-01-01 起停止中国/印度/澳大利亚等国卖家出售权限（仍可买/经纪/停放）
 - 结论：因支付服务商限制，域名平台 Sedo 自 2027-01-01 起仅保留 35 个国家/地区卖家资格，中国、印度、澳大利亚、阿联酋等被移出出售权限；这些地区仍可买、经纪、停放。12 月 31 日前未成交的议价将自动取消。
 - 证据：Domain Name Wire 2026-12-29 报道，12-30 日报与 @DomainNameWire 原文核验合并。
-- 怎么做：国内出海 SEO 团队及老域名投资者在 12 月 31 日前收尾 Sedo 在途交易，并提前迁移挂售至 Afternic、Atom 或 Spaceship。不要用虚假主体信息规避 KYC。
+- 怎么做：国内出海 SEO 团队及老域名投资者收尾 Sedo 在途交易，并把挂售迁到 Afternic、Atom 或 Spaceship。不要用虚假主体信息规避 KYC。
 - 来源：Domain Name Wire，https://domainnamewire.com/2026/12/29/sedo-cuts-off-domain-sellers-in-china-india-australia-and-more/
-- 首次收录：2026-12-30；最后更新：2026-12-30
+- 补充（2027-01-01）：政策已到生效日。中国、印度、澳大利亚、阿联酋等卖家出售权限按原报道应已停止；这些地区仍可买、经纪、停放。12 月 31 日前未成交议价按原报道应已自动取消。本班未再登录 Sedo 后台逐国复核卖家后台状态，执行前以 Sedo 账户实际权限为准。
+- 首次收录：2026-12-30；最后更新：2027-01-01
 
 ### ICANN 向注册商 Gname 发出违约通知
 - 结论：ICANN 因滥用投诉处理不当，向管理近 500 万个 `.com` 域名的注册商 Gname 发出正式违约通知（Breach Notice）。这是注册商合规事件，不是 Google 排名更新。
