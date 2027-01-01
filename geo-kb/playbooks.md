@@ -240,6 +240,17 @@
 - 结果记录：
 - 更新记录：2026-12-31 每日快讯新增。
 
+### [T-005] 批量低质 AI 页面清理与 Google AIO 引用监控防失真
+- 状态：待验证
+- 来源信号：2026-12-31 Search Engine Roundtable（Google John Mueller）https://www.seroundtable.com/google-ai-content-removal-42875.html ；Zenn https://zenn.dev/336/articles/d018d8643c193f
+- 适用引擎：Google Search / Google AI Overviews / AI Mode
+- 底层机制：1) Google 明确 `noindex` 与 `404` 均会将低质 AI 模板页移出索引，若过早用 `robots.txt` 屏蔽反而会阻止 Googlebot 读到 `noindex`；GSC 报表中残留的「已抓取未编入索引」属正常延迟，但仅删页面不提升保留页质量无法恢复站点权重。2) 自建 Google AIO 引用监控时，直接解析链接域名会被 `google.com/url?` 重定向污染，且未区分 HTTP 200 内的 API 业务错误（`status !== 0`）会把接口失败误判为「全域名脱落」。
+- 适用场景：清理过历史批量 AI 内容页的跨境独立站，以及自建 Google AIO 引用域名周度监测脚本的 GEO 团队
+- 执行步骤：1) 清理批量 AI 铺词页时优先返回 `404`/`410` 或加 `noindex`，保持 `robots.txt` 放行直至索引清理基本完成；2) 同步重构保留的核心商品页、品类页与评测页，补充实测数据与差异化信息；3) 在 AIO 引用监控脚本中加入 `google.com/url?` 的 `url=` 参数解包与 `display_url` 兜底，并严格过滤 `status !== 0` 的接口异常响应，不将其计入「无 AIO」或「引用脱落」。
+- 验证指标：GSC 有效核心页收录率与自然/AI 流量恢复速度 / AIO 引用域名周度差分报表的异常脱落误报率（目标 0%）
+- 结果记录：
+- 更新记录：2027-01-01 每日快讯新增。
+
 ## 待验证假设池
 | 编号 | 假设 | 验证方法 | 状态 |
 |---|---|---|---|
@@ -254,3 +265,4 @@
 - 2026-12-24 全量补扫：新增 T-001（价格与库存写进可见正文，不只依赖 JSON-LD），假设池新增 H-003（数字参数与场景描述）、H-004（多轮追问 Prompt）。
 - 2026-12-28 每日快讯：新增 C-003（面向 Google Grounding Snippets 抽取式流水线重构页面）、T-003（ChatGPT Search 审计使用非个性化临时对话屏蔽 Memory 干扰）。
 - 2026-12-30 每日快讯：新增 S-005（站内搜索支持 GTIN/料号检索与 AI Agent 结账链路巡检）。
+- 2027-01-01 每日快讯：新增 T-005（批量低质 AI 页面清理与 Google AIO 引用监控防失真）。
